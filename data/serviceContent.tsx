@@ -73,8 +73,8 @@ export interface ServiceContent {
 export const SERVICE_CONTENT: Record<string, ServiceContent> = {
   'mobile-mechanic': {
     id: 'mobile-mechanic',
-    seoTitle: 'Mobile Mechanic Near Me GTA | We Come to You 24/7',
-    seoDescription: 'Need a mechanic who comes to you? iFAST sends a mobile mechanic across the GTA, 24/7. Diagnostics and on-site repairs at home or roadside. Call now.',
+    seoTitle: '24/7 Mobile Mechanic GTA | Emergency On-Site Car Repair Pickering, Ajax, Oshawa',
+    seoDescription: 'Need a mechanic that comes to you? iFAST Roadside provides 24/7 mobile mechanic services across Pickering, Ajax, Whitby, Oshawa, and Scarborough. Expert diagnostics, on-site repairs, and emergency service. Call now.',
     keywords: 'mobile mechanic Pickering, emergency car repair Ajax, on-site mechanic Oshawa, mobile auto repair Whitby, 24/7 mechanic Scarborough, mobile engine diagnostics GTA',
     heroImage: '/mobile_mechanic_hero.jpg',
     blogSections: [
