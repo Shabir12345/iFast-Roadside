@@ -49,11 +49,11 @@ const BlogPost: React.FC = () => {
     datePublished: post.publishDate,
     author: {
       '@type': 'Organization',
-      name: 'iFAST Roadside & Mobile Tires',
+      name: 'iFAST Roadside Assistance',
     },
     publisher: {
       '@type': 'LocalBusiness',
-      name: 'iFAST Roadside & Mobile Tires',
+      name: 'iFAST Roadside Assistance',
       telephone: PHONE_NUMBER,
       url: 'https://www.ifastroadside.ca',
     },

@@ -18,11 +18,11 @@ const Blog: React.FC = () => {
     '@context': 'https://schema.org',
     '@type': 'Blog',
     name: 'iFAST Roadside Blog',
-    description: 'Expert roadside assistance tips, seasonal driving guides, and GTA auto service advice from iFAST Roadside & Mobile Tires.',
+    description: 'Expert roadside assistance tips, seasonal driving guides, and GTA auto service advice from iFAST Roadside Assistance.',
     url: 'https://www.ifastroadside.ca/blog',
     publisher: {
       '@type': 'LocalBusiness',
-      name: 'iFAST Roadside & Mobile Tires',
+      name: 'iFAST Roadside Assistance',
       telephone: PHONE_NUMBER,
     },
   };

@@ -484,7 +484,7 @@ export const CITY_CONTENT: Record<string, CityContent> = {
       },
       {
         question: 'Are you the same team with the 4.9-star Google rating?',
-        answer: 'Yes, this is iFAST Roadside & Mobile Tires, owner-operated, based at 20 Antrim Crescent in Scarborough with a unit stationed in North York. Safi, the owner-technician, answers the phone and does the work. Our review history is on Google if you want to check before calling.'
+        answer: 'Yes, this is iFAST Roadside Assistance, owner-operated, based at 20 Antrim Crescent in Scarborough with a unit stationed in North York. Safi, the owner-technician, answers the phone and does the work. Our review history is on Google if you want to check before calling.'
       }
     ],
     geo: { latitude: 43.7615, longitude: -79.4111 }

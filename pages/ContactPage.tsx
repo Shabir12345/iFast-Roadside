@@ -117,7 +117,7 @@ const ContactPage: React.FC = () => {
         <title>Contact iFAST Roadside Assistance | 24/7 GTA Roadside & Mobile Tires</title>
         <meta
           name="description"
-          content="Contact iFAST Roadside & Mobile Tires. Call +1 844-814-0070 for 24/7 roadside assistance across the Greater Toronto Area, or send us a message and we'll get right back to you."
+          content="Contact iFAST Roadside Assistance. Call +1 844-814-0070 for 24/7 roadside assistance across the Greater Toronto Area, or send us a message and we'll get right back to you."
         />
         <link rel="canonical" href={canonical} />
         <meta property="og:title" content="Contact iFAST Roadside Assistance" />

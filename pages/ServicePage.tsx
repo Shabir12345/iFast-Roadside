@@ -44,7 +44,7 @@ const ServicePage: React.FC = () => {
     "serviceType": title,
     "provider": {
       "@type": "LocalBusiness",
-      "name": "iFAST Roadside & Mobile Tires",
+      "name": "iFAST Roadside Assistance",
       "telephone": PHONE_NUMBER
     },
     "description": contentData.seoDescription,
