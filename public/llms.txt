@@ -1,4 +1,4 @@
-# iFAST Roadside Assistance & Mobile Tires
+# iFAST Roadside Assistance
 
 > 24/7 emergency roadside assistance and mobile tire service across the Greater Toronto Area (GTA). Fast ~30-minute average ETA. Damage-free, licensed, and insured. Upfront pricing and a real ETA are given before dispatch.
 
@@ -6,7 +6,7 @@
 
 iFAST Roadside Assistance is a mobile roadside and automotive service operating around the clock across the Greater Toronto Area — from Scarborough and Durham Region through Toronto, York, and Peel. Technicians come to the customer's location (roadside, home, or workplace); no shop visit is required for most services.
 
-- Name: iFAST Roadside Assistance & Mobile Tires
+- Name: iFAST Roadside Assistance
 - Phone: +1 844-814-0070
 - Email: info@ifastroadside.ca
 - Website: https://www.ifastroadside.ca

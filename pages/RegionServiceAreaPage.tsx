@@ -27,7 +27,7 @@ const RegionServiceAreaPage: React.FC = () => {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
-    name: `iFAST Roadside & Mobile Tires - ${content.name}`,
+    name: `iFAST Roadside Assistance - ${content.name}`,
     telephone: PHONE_NUMBER,
     description: content.seoDescription,
     areaServed: content.areaServed.map((city) => ({ '@type': 'City', name: city })),
