@@ -3,6 +3,7 @@ import { PhoneCall, Mail, MapPin, Clock, Send, CheckCircle, Loader2, ShieldCheck
 import { COMPANY_NAME, PHONE_NUMBER, WHATSAPP_URL, EMAIL, ADDRESS, BUSINESS_HOURS, SERVICES } from '../constants';
 import { trackPhoneCall, trackFormSubmit, trackEmailClick, trackWhatsAppClick } from '../utils/analytics';
 import WhatsAppButton, { WhatsAppIcon } from '../components/WhatsAppButton';
+import RatedLocalBadge from '../components/RatedLocalBadge';
 
 // Google Maps embed for the home base. Uses the keyless embed endpoint, so no
 // Maps API key or billing account is required.
@@ -212,6 +213,8 @@ const ContactPage: React.FC = () => {
                 allowFullScreen
               />
             </div>
+
+            <RatedLocalBadge className="mt-8 items-start" label="Find us on" />
           </div>
 
           {/* Right: form */}

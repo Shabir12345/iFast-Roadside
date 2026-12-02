@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Star, ChevronDown } from 'lucide-react';
 import { GOOGLE_REVIEWS } from '../constants';
 import { GoogleReview } from '../types';
+import RatedLocalBadge from './RatedLocalBadge';
 
 // Featurable live-reviews widget. Auto-syncs from the Google Business Profile,
 // so new reviews appear here with no code changes. If it fails to load, we fall
@@ -161,6 +162,8 @@ const GoogleReviews: React.FC = () => {
           ))}
         </div>
         )}
+
+        <RatedLocalBadge className="mt-10" />
       </div>
     </section>
   );
