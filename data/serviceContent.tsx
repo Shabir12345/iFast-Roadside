@@ -163,8 +163,8 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     heroImage: '/tire_service_hero.jpg',
     hero: {
       eyebrow: 'Roadside Tire Emergency',
-      h1: 'Flat Tire?',
-      h1Accent: 'We’ll Change It Where You Stand.',
+      h1: 'Mobile Tire Service:',
+      h1Accent: 'Your Flat Changed Where You Stand.',
       intro: 'Pulled over on the 401 with a shredded sidewall, or found the car sitting flat in the driveway this morning? We bring the jack, the impact gun and the torque wrench to you: no tow, no waiting room, no calling around for a shop that’s still open.',
     },
     featuresHeading: 'Everything We Handle Roadside',
@@ -361,7 +361,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     heroImage: '/jump_start_hero.jpg',
     hero: {
       eyebrow: 'Dead Battery Boost',
-      h1: 'Car Won’t Start?',
+      h1: 'Battery Boost & Jump Start:',
       h1Accent: 'We’ll Have You Running.',
       intro: 'Dash lights flicker, one click, then nothing. We carry commercial-grade boost packs that start everything from a Civic to a diesel pickup, and once you’re running we test whether the battery will actually hold, so you’re not stranded again tonight.',
     },
@@ -915,7 +915,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     heroImage: '/flat_tire_repair_hero.jpg',
     hero: {
       eyebrow: 'Puncture Repair On-Site',
-      h1: 'Nail in Your Tire?',
+      h1: 'Flat Tire Repair:',
       h1Accent: 'Patched Properly, At Your Door.',
       intro: 'A slow leak that needs topping up every second morning is a puncture, not bad luck. We come to you, pull the wheel, find the leak and fit a proper internal patch-plug, the repair a tire shop would do, done in your driveway.',
     },

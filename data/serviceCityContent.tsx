@@ -526,16 +526,16 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
     },
     pickering: {
       seoTitle: 'Mobile Tire Service Pickering | Flat Tire Repair 24/7 | iFAST Roadside',
-      seoDescription: 'Mobile tire service in Pickering: flat repair, tire change, and on-site swap across Bay Ridges, Amberlea, Liverpool, and the 401 corridor. 20-30 min arrival. Call iFAST.',
-      keywords: 'mobile tire service Pickering, flat tire repair Pickering, tire change Pickering, mobile tire Bay Ridges, 401 flat tire Pickering, emergency tire Pickering',
+      seoDescription: 'Mobile tire service in Pickering: flat tire repair, tire change and on-site replacement in Bay Ridges, Amberlea, Liverpool and on the 401. 20-30 min, 24/7.',
+      keywords: 'mobile tire service Pickering, flat tire repair Pickering, tire change Pickering, mobile tire Bay Ridges, 401 flat tire Pickering, emergency tire Pickering, nail in tire Pickering',
       h1: 'Mobile Tire Service in Pickering: Flat Tire Repair & On-Site Swap',
       intro: (
         <>
           <p className="mb-4">
-            Flat tire in Pickering? <strong>{COMPANY_NAME}</strong> rolls a fully-equipped mobile tire van to you anywhere in the city, including Bay Ridges, Amberlea, Liverpool, Dunbarton, and Rougemount, with a typical ETA of <strong>20-30 minutes</strong>. We handle plug repairs, tire replacements, seasonal swaps, and spare installs roadside, in driveways, and in parking lots across Pickering.
+            Flat tire in Pickering? <strong>{COMPANY_NAME}</strong> brings a fully equipped mobile tire van to wherever your car already is: a driveway in Bay Ridges, Amberlea, Liverpool, Dunbarton or Rougemount, the Pickering Town Centre lot, or the 401 shoulder. Pickering is the next city over from our base at <strong>20 Antrim Crescent in Scarborough</strong>, so typical arrival is <strong>20-30 minutes</strong>, 24/7, and we give you a real ETA on the call.
           </p>
           <p className="mb-4">
-            The 401 corridor through Pickering generates a huge share of our flat-tire calls, especially eastbound between Whites Road and Brock Road where construction debris is a constant hazard. We stage units close to this stretch during rush hours so highway flats are handled faster than you'd think.
+            The van carries a plug-patch kit, common 15" to 20" sizes for sedans, SUVs and light trucks, and a computerized balancer. A nail or screw in the tread gets plugged on the spot. A tire that can't be saved gets a proper replacement, balanced before you drive away, not a donut and a trip to a shop. <strong>Call {PHONE_NUMBER} for a fast, no-obligation quote.</strong>
           </p>
           <InlineCall source="pk_tire_intro" />
         </>
@@ -543,105 +543,72 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
       localScenario: (
         <>
           <p className="mb-4">
-            Pickering's tire-trouble map is consistent: the 401 onramps at Whites and Brock, Bayly Street construction zones, and the rural stretches of Brock Road north of Taunton where potholes multiply each spring. If you're at Pickering Town Centre, the Pickering GO Station, or near Petticoat Creek, we can typically be there in 20-25 minutes.
+            Pickering's flats follow the roads. The 401 between Whites Road and Brock Road collects construction and transport debris, Bayly Street has its share of work zones, and Brock Road north of Taunton breaks up into potholes every spring. Winter adds another one: cold nights drop tire pressure, and a slow leak that was fine yesterday is flat in the morning.
           </p>
           <p className="mb-4">
-            For commuters heading into or out of the city, we also do after-hours tire work, meaning if you discover a slow leak at 6 AM before your morning drive, we can be in your driveway within the half-hour.
+            For highway shoulder calls, the technician sets out cones and high-viz strobes and secures the scene before touching the car. For driveway, condo and workplace calls, you don't need to move the vehicle at all. We also come to the Pickering GO Station lot, Pickering Town Centre, and the plazas along Kingston Road, so a flat found after a train ride home or a shopping trip doesn't turn into a tow.
           </p>
+          <p className="mb-4">
+            Tire jobs we handle in Pickering every week:
+          </p>
+          <ul className="list-disc pl-6 mb-4 space-y-2">
+            <li><strong>Flat tire repair:</strong> plug or patch a nail, screw or small puncture in the tread.</li>
+            <li><strong>Flat tire change:</strong> spare or donut fitted when you have one and need to get moving.</li>
+            <li><strong>Tire replacement:</strong> a new tire mounted and balanced on-site when the old one can't be saved.</li>
+            <li><strong>Seasonal changeover:</strong> winter or summer tires swapped in your driveway.</li>
+            <li><strong>Slow leak check:</strong> valve, bead and rim checks when a tire keeps losing air.</li>
+          </ul>
         </>
       ),
       uniqueAngle: (
-        <p className="mb-4">
-          Many Pickering residents commute daily on the 401, so a flat discovered before work is a same-day disaster. We offer early-morning (5-8 AM) dispatch in Pickering specifically for commuters, and we'll time the work so you're still on the road by rush hour.
-        </p>
+        <>
+          <p className="mb-4">
+            {COMPANY_NAME} is owner-operated. The name you'll see across our {GOOGLE_REVIEWS_COUNT} Google reviews is <strong>Safi</strong>, the owner-technician who answers the phone and does the work himself. A recent Pickering review says it in one line:
+          </p>
+          <p className="mb-4 border-l-4 border-brand-yellow pl-4 italic text-gray-700">
+            "Best mobile tire service in pickering very reliable" <strong>(Chris Moitalta, verified Google review)</strong>
+          </p>
+          <p className="mb-4">
+            We're licensed and insured, we work damage-free, and you don't need your own jack, wrench or spare. We bring the tools and the tire.
+          </p>
+        </>
       ),
-      priceNote: 'Pickering rates are our standard East GTA zone: no "out of zone" surcharges. Plug repairs are fastest and cheapest when the puncture is in the tread.',
+      priceNote: 'We give you the price up front on the call, before the van rolls. Pickering is part of our standard East GTA zone, so there is no "out of zone" surcharge. A plug repair is the fastest and cheapest fix when the puncture is in the tread. Call for a fast, no-obligation quote.',
       faqs: [
         {
-          question: 'How fast do you reach the 401 in Pickering?',
-          answer: 'Typical ETA to the 401 corridor through Pickering is 20-30 minutes. For highway work we deploy cones and strobes before touching the vehicle: driver safety first.'
+          question: 'How fast can you reach me for a flat in Pickering?',
+          answer: 'Typical arrival anywhere in Pickering is 20-30 minutes, since we dispatch from Scarborough right next door. Bay Ridges and west Pickering are usually on the faster end. We give you a live ETA when you call.'
+        },
+        {
+          question: 'Can you fix a flat on the 401 in Pickering?',
+          answer: 'Yes. For highway shoulder work we set out cones and strobes and secure the scene before touching the vehicle. If the shoulder is not safe to work on, we will tell you and arrange the safest option.'
         },
         {
           question: 'Can you help me at Pickering Town Centre or the GO Station?',
-          answer: 'Absolutely. Parking-lot tire service at Pickering Town Centre, the Pickering GO Station, and surrounding plazas is one of our most common call types. We work around security and parking flow without issues.'
+          answer: 'Yes. Parking-lot tire service at Pickering Town Centre, the Pickering GO Station and the Kingston Road plazas is a common call. You do not need to move the car.'
         },
         {
           question: 'What if my tire has sidewall damage?',
-          answer: 'Sidewall punctures can\'t be safely plugged: the tire needs replacement. We carry common sizes on the van and can install a new tire on-site or mount your spare while we source the exact tire you want.'
-        }
-      ]
-    },
-    ajax: {
-      seoTitle: 'Mobile Tire Change Ajax | 24/7 Flat Tire Repair | iFAST Roadside',
-      seoDescription: 'Flat tire in Ajax? iFAST brings mobile tire repair to your driveway or the 401 shoulder: Harwood, Salem, Pickering Village. 25-35 min, 24/7. Call for a quote.',
-      keywords: 'mobile tire change Ajax, flat tire repair Ajax, tire change Ajax, mobile tire Harwood, 401 flat tire Ajax, nail in tire Ajax, on-site tire Ajax',
-      h1: 'Mobile Tire Change in Ajax: On-Site Flat Tire Repair',
-      intro: (
-        <>
-          <p className="mb-4">
-            A flat in Ajax shouldn't mean nursing a donut to a shop across town. <strong>{COMPANY_NAME}</strong> brings the tire shop to wherever your car already is: a driveway in Pickering Village, the Ajax GO lot, or the 401 shoulder near Westney, so you skip the tow entirely. Our typical Ajax arrival is <strong>25-35 minutes</strong>, 24/7, and we'll always give you a real ETA on the call.
-          </p>
-          <p className="mb-4">
-            The van arrives stocked with a plug-patch kit, common 15" to 20" sizes for sedans, SUVs, and light trucks, and a computerized balancer. A tread puncture gets plugged on the spot; a tire that can't be saved gets a real replacement and is balanced before you drive off. <strong>Call {PHONE_NUMBER} for a fast, no-obligation quote.</strong>
-          </p>
-          <InlineCall source="service_city_tire-change_ajax_intro" />
-        </>
-      ),
-      localScenario: (
-        <>
-          <p className="mb-4">
-            Ajax is a city of newer subdivisions, including Nottingham, Audley, Discovery Bay, and Riverside, where there's often no corner tire shop nearby. We fill that gap so you don't have to tow to Whitby or Pickering. Flats here cluster on the 401 eastbound near Westney and Salem (transport debris) and on Harwood's freeze-thaw potholes through the winter and spring.
-          </p>
-          <p className="mb-4">
-            Whether you're stuck in a Central Ajax driveway, at the Durham Centre, or on the shoulder by the Ajax GO Station, we come straight to the spot. The most common call we get is a nail or screw found at a bad time, and a stocked van with the right tools turns that from a lost afternoon into a quick fix.
-          </p>
-        </>
-      ),
-      uniqueAngle: (
-        <>
-          <p className="mb-4">
-            {COMPANY_NAME} is owner-operated, and the name across our {GOOGLE_REVIEWS_COUNT} Google reviews is <strong>Safi</strong>, the owner-technician who picks up the phone and does the work himself. One review sums up the no-tools, fast-fix situation we handle constantly:
-          </p>
-          <p className="mb-4 border-l-4 border-brand-yellow pl-4 italic text-gray-700">
-            "I got a flat tire yesterday and didn't have the right tools with me... From the moment I called until the technician arrived and changed the tire, it took less than 20 minutes!" <strong>(Mohammad Badakhash, verified Google review)</strong>
-          </p>
-          <p className="mb-4">
-            We're licensed and insured, we work damage-free, and that's the whole point of mobile service: you don't need a spare, a jack, or a lug wrench. We carry it all and bring it to your door.
-          </p>
-        </>
-      ),
-      priceNote: 'We give you the price up front on the call, before the van rolls, with no hidden distance fees, no after-hours premium, no "out of zone" surcharge in Ajax. Customers consistently call our pricing fair. Call for a fast, no-obligation quote.',
-      faqs: [
-        {
-          question: 'How fast can you reach me for a flat in Ajax?',
-          answer: 'Typical Ajax arrival is 25-35 minutes from call to van on-site. Pickering Village and west Ajax tend to be on the faster end since they\'re closer to our Scarborough base; Audley and north Ajax add a few minutes. We give you a live ETA when you call.'
+          answer: 'A sidewall puncture cannot be safely plugged, so the tire needs replacing. We carry common sizes on the van and can mount and balance a new tire on-site, or fit your spare while we get the exact tire you want.'
         },
         {
-          question: 'Do you carry the tools and a tire if I don\'t have a spare?',
-          answer: 'Yes, that\'s the whole point of mobile service. We carry common 15" to 20" sizes, a plug-patch kit, and a computerized balancer. If your exact size isn\'t on the van, we plug or patch the original, mount your spare, or pre-order your tire so you\'re not stranded.'
-        },
-        {
-          question: 'Do you work in Ajax subdivision driveways?',
-          answer: 'Yes. We service every neighborhood from Pickering Village to Audley, Nottingham, Discovery Bay, and Riverside, plus the Ajax GO and Durham Centre lots. If your driveway fits a van, we can do the work there.'
-        },
-        {
-          question: 'What does a flat repair or tire change cost in Ajax?',
-          answer: 'We give you the exact price on the call before we dispatch, so there are no surprises when we arrive. A plug or patch of a tread puncture is the fastest, and a full replacement is quoted before we start. Customers consistently describe our pricing as fair. Call ' + PHONE_NUMBER + ' for a quick quote.'
+          question: 'Do I need a spare tire for you to help?',
+          answer: 'No. If the puncture is in the tread we can usually repair it on the spot. If it cannot be repaired and we have your size on the van, we replace it there. Call ' + PHONE_NUMBER + ' with your make, model and year and we will confirm before we roll.'
         }
       ]
     },
     whitby: {
       seoTitle: 'Mobile Tire Service Whitby & Brooklin | Flat Tire Repair 24/7 | iFAST',
-      seoDescription: 'Mobile flat tire service across Whitby and Brooklin. On-site tire repair, replacement, and seasonal swaps along the 401, 407, and 412. 30-40 min arrival. Call now.',
-      keywords: 'mobile tire service Whitby, flat tire repair Whitby, tire change Whitby, mobile tire Brooklin, 412 flat tire, 401 flat tire Whitby, emergency tire Whitby',
+      seoDescription: 'Mobile flat tire repair, tire change and on-site replacement across Whitby and Brooklin, including the 401, 407 and 412. 30-40 min arrival, 24/7. Call iFAST.',
+      keywords: 'mobile tire service Whitby, flat tire repair Whitby, tire change Whitby, mobile tire Brooklin, 412 flat tire, 401 flat tire Whitby, emergency tire Whitby, nail in tire Whitby',
       h1: 'Mobile Tire Service in Whitby: Flat Tire Repair Across the 401/407/412',
       intro: (
         <>
           <p className="mb-4">
-            Whitby is spread out, from Port Whitby on the lake to Brooklin in the north, and a flat tire can happen anywhere along the 401, 407, or the 412 connector. <strong>{COMPANY_NAME}</strong> dispatches mobile tire units to all of it with a <strong>30-40 minute</strong> typical ETA. Plug, patch, replace, or swap, we bring the tools and tires to you.
+            Whitby is spread out, from Port Whitby on the lake to Brooklin in the north, and a flat can happen anywhere in between: a driveway in Williamsburg, the Thickson Road plazas, or the shoulder of the 401, 407 or 412. <strong>{COMPANY_NAME}</strong> sends a mobile tire van to all of it, with a typical arrival of <strong>30-40 minutes</strong>, 24/7. We give you a real ETA on the call, not a guess.
           </p>
           <p className="mb-4">
-            Whitby's 412 shoulder is one of the highest flat-tire hotspots in Durham because it's a relatively new highway with debris that still works its way off construction zones. We've handled dozens of 412 flats and know how to get in and out safely.
+            The van carries a plug-patch kit, common 15" to 20" sizes for sedans, SUVs and light trucks, and a computerized balancer. A tread puncture gets plugged on the spot; a tire that can't be saved gets a proper replacement, balanced before you leave. <strong>Call {PHONE_NUMBER} for a fast, no-obligation quote.</strong>
           </p>
           <InlineCall source="wh_tire_intro" />
         </>
@@ -649,46 +616,75 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
       localScenario: (
         <>
           <p className="mb-4">
-            The common Whitby call patterns: Port Whitby/Victoria Street lakefront driveways, downtown Whitby's older neighborhoods where curbs chew through sidewalls, the 412 shoulder between the 401 and 407 interchanges, and Brooklin residential streets. We route the closest van in real time: there's no "one truck fits Whitby" approach here because the city is too big for that.
+            The Whitby calls follow a pattern: lakefront driveways around Port Whitby and Victoria Street, the older downtown streets where tight curbs are hard on sidewalls, the newer subdivisions in Taunton North and Williamsburg, and Brooklin along Baldwin Street and Winchester Road. Highway flats come from the 401 near Brock and Thickson, and from the 412 between the 401 and 407.
           </p>
           <p className="mb-4">
-            If you're stuck at the Whitby GO, the Thickson Road commercial strip, or along Rossland Road, we'll come directly to the parking spot or shoulder.
+            On a highway shoulder, the technician sets out cones and high-viz strobes and secures the scene before touching the car. In a driveway, a condo lot, at Whitby GO or along Rossland Road, you don't need to move the vehicle. We come straight to it.
           </p>
+          <p className="mb-4">
+            Tire jobs we handle across Whitby and Brooklin:
+          </p>
+          <ul className="list-disc pl-6 mb-4 space-y-2">
+            <li><strong>Flat tire repair:</strong> plug or patch a nail, screw or small puncture in the tread.</li>
+            <li><strong>Flat tire change:</strong> your spare fitted so you can get moving.</li>
+            <li><strong>Tire replacement:</strong> a new tire mounted and balanced on-site.</li>
+            <li><strong>Seasonal changeover:</strong> all four wheels swapped in your driveway. Book ahead in the October and April rush.</li>
+            <li><strong>Slow leak check:</strong> valve, bead and rim checks when a tire keeps losing air.</li>
+          </ul>
         </>
       ),
       uniqueAngle: (
-        <p className="mb-4">
-          Brooklin residents often struggle to find same-day tire service because most tire shops are further south. We reach Brooklin in 30-40 minutes, meaning you don't have to choose between a long wait at a shop or driving on a spare through winter roads.
-        </p>
+        <>
+          <p className="mb-4">
+            Brooklin drivers often struggle to find same-day tire help because most tire shops sit further south. A mobile van means you don't have to choose between a long wait at a shop and driving on a donut through winter roads.
+          </p>
+          <p className="mb-4">
+            {COMPANY_NAME} is owner-operated, and the name across our {GOOGLE_REVIEWS_COUNT} Google reviews is <strong>Safi</strong>, the owner-technician. A typical tire review reads like this one:
+          </p>
+          <p className="mb-4 border-l-4 border-brand-yellow pl-4 italic text-gray-700">
+            "I had a screw in my tire I contact them both over the phone and then sent some photos to ensure they could fix the tire at my house." <strong>(Monic Santamaria, verified Google review)</strong>
+          </p>
+          <p className="mb-4">
+            Sending a photo of the tire before we roll is the quickest way to know if it can be repaired, and it's how we confirm we're bringing the right size.
+          </p>
+        </>
       ),
-      priceNote: 'Whitby is the east edge of our core zone. No distance surcharges: standard East GTA rates apply across the city including Brooklin.',
+      priceNote: 'We give you the price up front on the call, before the van rolls. Standard East GTA rates apply across Whitby, including Brooklin, with no distance surcharge. Call for a fast, no-obligation quote.',
       faqs: [
         {
-          question: 'Do you service Brooklin for flat tires?',
-          answer: 'Yes. Brooklin calls typically get a 30-45 minute ETA. We handle both in-driveway service and roadside work along Baldwin Street and Winchester Road.'
+          question: 'How fast can you reach me for a flat in Whitby?',
+          answer: 'Typical arrival is 30-40 minutes anywhere in Whitby. South Whitby near the 401 is usually on the faster end, and Brooklin can take a few minutes longer. We give you a live ETA when you call.'
         },
         {
-          question: 'What about flats on the 412?',
-          answer: 'The 412 is one of our regular highway routes. We deploy cones and high-viz before touching the vehicle and have handled dozens of shoulder-side tire replacements there.'
+          question: 'Do you service Brooklin for flat tires?',
+          answer: 'Yes. Brooklin calls typically get a 30-45 minute ETA. We do driveway service and roadside work along Baldwin Street and Winchester Road.'
+        },
+        {
+          question: 'Can you fix a flat on the 412 or the 401 in Whitby?',
+          answer: 'Yes. For highway work we set out cones and high-viz before touching the vehicle. If the shoulder is not safe to work on, we will tell you and arrange the safest option.'
         },
         {
           question: 'Can you swap all four tires in a Whitby driveway?',
-          answer: 'Yes, seasonal tire changeovers (all four wheels) are a common service. Book ahead during October/April rush for shorter ETAs.'
+          answer: 'Yes. Seasonal tire changeovers are a common service. Book ahead during the October and April rush for the shortest wait.'
+        },
+        {
+          question: 'Do I need a spare tire for you to help?',
+          answer: 'No. A tread puncture can usually be repaired on the spot, and if the tire cannot be saved and we have your size, we replace it there. Call ' + PHONE_NUMBER + ' with your make, model and year and we will confirm before we roll.'
         }
       ]
     },
     oshawa: {
       seoTitle: 'Mobile Tire Service Oshawa | 24/7 Flat Tire Repair | iFAST Roadside',
-      seoDescription: 'Mobile tire service in Oshawa. Flat repair, tire change, and on-site swap across Downtown, Samac, Vanier, UOIT, and the 401 corridor. 35-50 min honest arrival.',
-      keywords: 'mobile tire service Oshawa, flat tire repair Oshawa, tire change Oshawa, UOIT mobile tire, Durham College flat tire, 401 flat tire Oshawa',
+      seoDescription: 'Mobile tire service in Oshawa: flat tire repair, tire change and on-site replacement Downtown, in Samac, Vanier, near Ontario Tech and on the 401. Honest ETAs.',
+      keywords: 'mobile tire service Oshawa, flat tire repair Oshawa, tire change Oshawa, Ontario Tech mobile tire, Durham College flat tire, 401 flat tire Oshawa, nail in tire Oshawa',
       h1: 'Mobile Tire Service in Oshawa: Honest ETAs, 24/7 Dispatch',
       intro: (
         <>
           <p className="mb-4">
-            Oshawa sits at the east edge of our East GTA service zone, so our honest typical ETA here is <strong>35-50 minutes</strong>, and we tell you that upfront instead of promising something we can't deliver. <strong>{COMPANY_NAME}</strong> is one of the few Scarborough-based mobile tire teams that routinely runs Oshawa calls, handling flats, replacements, swaps, and spare installs across Downtown, Samac, Vanier, and the UOIT area.
+            Oshawa sits at the east edge of our East GTA zone, so our honest typical ETA here is <strong>35-50 minutes</strong>, and we tell you that up front instead of promising something we can't deliver. <strong>{COMPANY_NAME}</strong> runs mobile tire calls across Downtown Oshawa, Samac, Vanier, Windfields, and the Ontario Tech and Durham College area, 24/7.
           </p>
           <p className="mb-4">
-            Oshawa drivers get flats on the 401 near Ritson and Harmony, on the 407/412 interchange, and in the older downtown neighborhoods where curbs and potholes are rough on sidewalls. Our vans carry common sizes and we'll confirm stock before rolling.
+            The van carries a plug-patch kit, common 15" to 20" sizes for sedans, SUVs and light trucks, and a computerized balancer, and we confirm your size before we roll. A nail in the tread gets plugged on the spot; a tire that can't be saved gets a proper replacement, balanced before you leave. <strong>Call {PHONE_NUMBER} for a fast, no-obligation quote.</strong>
           </p>
           <InlineCall source="os_tire_intro" />
         </>
@@ -696,31 +692,57 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
       localScenario: (
         <>
           <p className="mb-4">
-            The usual Oshawa patterns: UOIT/Durham College student driveways and parking lots, downtown Oshawa's King and Simcoe corridors, industrial zones near the GM complex, and the 401 stretches both directions around Thornton and Park Road. We also handle Oshawa Centre parking lot calls during business hours.
+            Oshawa flats come from a few familiar places: the 401 around Ritson, Harmony and Thornton, the 407 and 412 interchange, the older downtown streets along King and Simcoe where curbs and potholes are rough on sidewalls, and the industrial roads in the south end. Cold snaps add slow leaks that show up flat in the morning.
           </p>
           <p className="mb-4">
-            If you're a commuter stuck on the 401 heading into Toronto, we'll reach you faster if you're westbound: our vans already staged closer to the Durham line catch those first.
+            We come to driveways, student housing lots, the Oshawa Centre parking lot and workplace lots, so you don't have to move the car. On a highway shoulder the technician sets out cones and strobes and secures the scene before starting work.
           </p>
+          <p className="mb-4">
+            Tire jobs we handle in Oshawa:
+          </p>
+          <ul className="list-disc pl-6 mb-4 space-y-2">
+            <li><strong>Flat tire repair:</strong> plug or patch a nail, screw or small puncture in the tread.</li>
+            <li><strong>Flat tire change:</strong> your spare fitted so you can get moving.</li>
+            <li><strong>Tire replacement:</strong> a new tire mounted and balanced on-site.</li>
+            <li><strong>Seasonal changeover:</strong> winter or summer tires swapped in your driveway.</li>
+            <li><strong>Slow leak check:</strong> valve, bead and rim checks when a tire keeps losing air.</li>
+          </ul>
         </>
       ),
       uniqueAngle: (
-        <p className="mb-4">
-          Students and commuters in Oshawa often can't wait hours for a tow + shop visit. We bring the shop to the driveway, particularly useful for UOIT/Durham College residents who live away from family and don't have a backup ride.
-        </p>
+        <>
+          <p className="mb-4">
+            Students and commuters in Oshawa often can't wait hours for a tow and a shop visit, especially near Ontario Tech and Durham College where many drivers live away from family and have no backup ride. A mobile van brings the shop to the driveway.
+          </p>
+          <p className="mb-4">
+            {COMPANY_NAME} is owner-operated, and the name across our {GOOGLE_REVIEWS_COUNT} Google reviews is <strong>Safi</strong>, the owner-technician. One customer described a repeat tire call this way:
+          </p>
+          <p className="mb-4 border-l-4 border-brand-yellow pl-4 italic text-gray-700">
+            "Two days after the first repair, my tire started losing air again because of a completely different issue. I called them, and they arrived within 20 minutes." <strong>(Hayoung, verified Google review)</strong>
+          </p>
+        </>
       ),
-      priceNote: 'Oshawa has a small distance adjustment vs. Scarborough-core rates due to further travel. We quote everything upfront before we roll.',
+      priceNote: 'Oshawa has a small distance adjustment compared with Scarborough-core rates because of the extra travel. We quote everything up front on the call, before we roll.',
       faqs: [
         {
           question: 'Is 35-50 minutes really the ETA for Oshawa?',
-          answer: 'Yes, and that\'s an honest range. We\'ve seen competitors promise 20 minutes and show up in 90. Our Scarborough dispatch means real drive time to Oshawa is 35-50 min during normal traffic.'
+          answer: 'Yes, and that is an honest range. Our dispatch is in Scarborough, so real drive time to Oshawa is 35-50 minutes in normal traffic. We give you a live ETA when you call.'
         },
         {
-          question: 'Do you service UOIT/Durham College area?',
-          answer: 'Yes. Student housing around Simcoe North, Conlin, and Windfields is a regular service area. We do parking lot and driveway work there multiple times a week.'
+          question: 'Do you service the Ontario Tech and Durham College area?',
+          answer: 'Yes. Student housing around Simcoe North, Conlin and Windfields is part of our regular service area. We do parking lot and driveway work there.'
         },
         {
           question: 'Can I get same-day tire replacement in Oshawa?',
-          answer: 'If we have your size on the van, yes, same hour, not just same day. For less common sizes we can plug/patch or install a spare immediately and pre-order the exact tire for a follow-up.'
+          answer: 'If we have your size on the van, yes: same visit, not just same day. For less common sizes we can repair the original if possible or fit your spare right away, then come back with the exact tire.'
+        },
+        {
+          question: 'Can you fix a flat on the 401 in Oshawa?',
+          answer: 'Yes. For highway work we set out cones and strobes and secure the scene first. If the shoulder is not safe to work on, we will tell you and arrange the safest option.'
+        },
+        {
+          question: 'Do I need a spare tire for you to help?',
+          answer: 'No. A tread puncture can usually be repaired on the spot, and if the tire cannot be saved and we have your size, we replace it there. Call ' + PHONE_NUMBER + ' with your make, model and year and we will confirm before we roll.'
         }
       ]
     }

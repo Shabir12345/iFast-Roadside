@@ -21,7 +21,8 @@ import { serviceHref } from '../utils/serviceHref';
 // (Tracked as an open task — see the money-page rebuild follow-up.)
 const NOINDEX_COMBOS = new Set<string>([
   'mobile-mechanic/pickering', 'mobile-mechanic/ajax',
-  'tire-change/pickering', 'tire-change/whitby', 'tire-change/oshawa',
+  // tire-change/pickering, /whitby, /oshawa released 2026-12-09: rebuilt to the
+  // E-E-A-T standard (real review quotes, service list, 5 FAQs each).
   'jump-start/ajax', 'jump-start/whitby', 'jump-start/oshawa',
   'lockout/ajax', 'lockout/whitby', 'lockout/oshawa',
   'fuel/scarborough', 'fuel/ajax', 'fuel/whitby', 'fuel/oshawa',
