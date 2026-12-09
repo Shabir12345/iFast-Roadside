@@ -39,7 +39,7 @@ const Hero: React.FC = () => {
             </div>
 
             <h1 className="text-5xl md:text-6xl lg:text-[5rem] font-black text-brand-dark mb-6 tracking-tight leading-[1]">
-              Stranded anywhere in the GTA? <br className="hidden sm:block" />
+              24/7 Roadside Assistance Across the GTA. <br className="hidden sm:block" />
               <span className="text-brand-yellow drop-shadow-sm">Help Arrives in 30 Minutes.</span>
             </h1>
 

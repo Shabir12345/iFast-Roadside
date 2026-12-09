@@ -35,7 +35,8 @@ await warmup();
 // Kept in sync with NOINDEX_COMBOS in pages/ServiceCityPage.tsx.
 const NOINDEX_COMBOS = [
   'mobile-mechanic/pickering', 'mobile-mechanic/ajax',
-  'tire-change/pickering', 'tire-change/whitby', 'tire-change/oshawa',
+  // tire-change/pickering, /whitby, /oshawa released 2026-12-09: rebuilt to the
+  // E-E-A-T standard (real review quotes, service list, 5 FAQs each).
   'jump-start/ajax', 'jump-start/whitby', 'jump-start/oshawa',
   'lockout/ajax', 'lockout/whitby', 'lockout/oshawa',
   'fuel/scarborough', 'fuel/ajax', 'fuel/whitby', 'fuel/oshawa',
