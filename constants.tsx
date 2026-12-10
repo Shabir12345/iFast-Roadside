@@ -122,6 +122,7 @@ export const SERVICES: ServiceItem[] = [
   },
   {
     id: '24-hour-roadside',
+    noCityPages: true,
     title: '24/7 Emergency Service',
     description: 'Stranded at 2am? Dead battery, flat tire, locked out, or out of fuel: our mobile units run around the clock across the GTA and reach you in 15 to 30 minutes.',
     icon: Clock,

@@ -335,7 +335,7 @@ const ServiceCityPage: React.FC = () => {
               return (
                 <Link
                   key={s.id}
-                  to={`/service/${s.id}/${city}`}
+                  to={s.noCityPages ? serviceHref(s.id) : `/service/${s.id}/${city}`}
                   className="group bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md hover:border-brand-yellow/50 transition-all flex flex-col items-center text-center"
                 >
                   <div className="w-14 h-14 bg-gray-50 text-brand-dark rounded-full flex items-center justify-center mb-4 group-hover:bg-brand-yellow group-hover:text-white transition-colors duration-300">
