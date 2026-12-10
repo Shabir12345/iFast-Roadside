@@ -278,7 +278,7 @@
        signal. They are still prerendered via NOINDEX_COMBOS in scripts/prerender.mjs.
        Re-add a combo here when it is rebuilt to the E-E-A-T standard. -->
   <url><loc>https://www.ifastroadside.ca/service/tire-change/scarborough</loc><lastmod>2026-07-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.ifastroadside.ca/service/tire-change/ajax</loc><lastmod>2026-07-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.ifastroadside.ca/service/tire-change/ajax</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.ifastroadside.ca/service/tire-change/pickering</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.ifastroadside.ca/service/tire-change/whitby</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.ifastroadside.ca/service/tire-change/oshawa</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -288,6 +288,8 @@
 
   <url><loc>https://www.ifastroadside.ca/service/lockout/scarborough</loc><lastmod>2026-07-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.ifastroadside.ca/service/lockout/pickering</loc><lastmod>2026-07-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.ifastroadside.ca/service/lockout/whitby</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.ifastroadside.ca/service/lockout/oshawa</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
   <url><loc>https://www.ifastroadside.ca/service/fuel/pickering</loc><lastmod>2026-07-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 

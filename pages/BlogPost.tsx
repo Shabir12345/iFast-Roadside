@@ -6,6 +6,7 @@ import { PHONE_NUMBER, SERVICES } from '../constants';
 import { trackPhoneCall } from '../utils/analytics';
 import WhatsAppButton from '../components/WhatsAppButton';
 import { serviceHref } from '../utils/serviceHref';
+import { photo } from '../utils/photo';
 
 const categoryColors: Record<string, string> = {
   'Emergency Tips': 'bg-red-100 text-red-700',
@@ -35,7 +36,21 @@ const BlogPost: React.FC = () => {
     );
   }
 
-  const relatedPosts = BLOG_POSTS.filter(p => p.slug !== post.slug).slice(0, 2);
+  // Related posts: the ones sharing the most related services, ties broken by
+  // the posts that follow this one in the list (wrapping). This used to be "the
+  // first two posts" everywhere, which left most posts linked only from /blog.
+  const ownServices = new Set(BLOG_RELATED_SERVICES[post.slug ?? ''] ?? []);
+  const selfIndex = BLOG_POSTS.findIndex(p => p.slug === post.slug);
+  const relatedPosts = BLOG_POSTS
+    .map((p, i) => ({
+      p,
+      overlap: (BLOG_RELATED_SERVICES[p.slug ?? ''] ?? []).filter(s => ownServices.has(s)).length,
+      distance: (i - selfIndex + BLOG_POSTS.length) % BLOG_POSTS.length,
+    }))
+    .filter(({ p }) => p.slug !== post.slug)
+    .sort((a, b) => b.overlap - a.overlap || a.distance - b.distance)
+    .slice(0, 4)
+    .map(({ p }) => p);
   const relatedServices = (BLOG_RELATED_SERVICES[post.slug ?? ''] ?? [])
     .map(id => SERVICES.find(s => s.id === id))
     .filter((s): s is typeof SERVICES[number] => Boolean(s));
@@ -124,7 +139,7 @@ const BlogPost: React.FC = () => {
             {/* Hero image */}
             <div className="relative rounded-3xl overflow-hidden h-72 md:h-[440px] bg-gray-100 mb-10">
               <img
-                src={post.heroImage}
+                {...photo(post.heroImage)}
                 alt={post.heroImageAlt}
                 className="w-full h-full object-cover"
               />
@@ -239,7 +254,7 @@ const BlogPost: React.FC = () => {
                     className="group flex gap-4 bg-gray-50 rounded-2xl p-5 border border-gray-100 hover:border-brand-yellow/40 hover:bg-white hover:shadow-md transition-all"
                   >
                     <div className="w-20 h-20 rounded-xl overflow-hidden flex-shrink-0 bg-gray-200">
-                      <img src={related.heroImage} alt={related.heroImageAlt} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+                      <img {...photo(related.heroImage)} loading="lazy" alt={related.heroImageAlt} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
                     </div>
                     <div className="flex flex-col justify-center">
                       <span className={`text-xs font-bold px-2 py-0.5 rounded-full w-fit mb-1.5 ${categoryColors[related.category] ?? 'bg-gray-100 text-gray-700'}`}>{related.category}</span>

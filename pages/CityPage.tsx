@@ -8,6 +8,7 @@ import GoogleReviews from '../components/GoogleReviews';
 import { trackPhoneCall } from '../utils/analytics';
 import WhatsAppButton from '../components/WhatsAppButton';
 import { serviceHref } from '../utils/serviceHref';
+import { photo } from '../utils/photo';
 
 // Where the unit that serves each city actually rolls from. Scarborough is the
 // home base (20 Antrim Cres) and North York has its own stationed unit; the
@@ -129,6 +130,7 @@ const CityPage: React.FC = () => {
         <meta property="og:url" content={canonical} />
         <meta property="og:image" content={`https://www.ifastroadside.ca${content.heroImage}`} />
         <meta property="og:type" content="website" />
+        <meta name="twitter:card" content="summary_large_image" />
         <script type="application/ld+json">{JSON.stringify(localBusinessLd)}</script>
         <script type="application/ld+json">{JSON.stringify(breadcrumbLd)}</script>
         <script type="application/ld+json">{JSON.stringify(faqLd)}</script>
@@ -200,7 +202,7 @@ const CityPage: React.FC = () => {
 
           <div className="w-full lg:w-1/2 relative min-h-[400px] lg:min-h-[600px]">
             <img
-              src={content.heroImage}
+              {...photo(content.heroImage)}
               alt={`iFAST technician on a ${content.name} roadside assistance call`}
               className="absolute inset-0 w-full h-full object-cover"
             />

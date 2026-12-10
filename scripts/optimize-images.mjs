@@ -42,6 +42,19 @@ const jobs = [
   // About-section photos render at ~h-64 in a half-width column.
   { in: 'roadside_assistance_help.jpg', out: 'roadside_assistance_help.webp', width: 760, fmt: 'webp', quality: 72 },
   { in: 'roadside_technician_towing.jpg', out: 'roadside_technician_towing.webp', width: 760, fmt: 'webp', quality: 72 },
+  // Page hero photos (service, city, service-city, blog, mobile-mechanic). The
+  // .jpg originals stay in public/ for og:image (some share scrapers still skip
+  // WebP); pages render these WebP copies via utils/photo.ts, which also supplies
+  // width/height so the browser reserves space before the image arrives. If you
+  // change a size here, update PHOTO_SIZES in utils/photo.ts to match.
+  ...[
+    'battery_diagnostic_hero', 'battery_replacement_hero', 'car_lockout_hero',
+    'flat_tire_repair_hero', 'fuel_delivery_hero', 'jump_start_hero',
+    'mobile_mechanic_hero', 'roadside_assistance_help', 'roadside_technician_towing',
+    'spare_tire_change_hero', 'tire_installation_hero',
+  ].map((name) => ({ in: `${name}.jpg`, out: `img/${name}.webp`, width: 1280, fmt: 'webp', quality: 72 })),
+  // Portrait 1280x1920 original was the heaviest file on the site (340 KiB).
+  { in: 'tire_service_hero.jpg', out: 'img/tire_service_hero.webp', width: 1024, fmt: 'webp', quality: 70 },
 ];
 
 for (const job of jobs) {

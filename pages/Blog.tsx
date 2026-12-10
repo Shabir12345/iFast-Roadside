@@ -5,6 +5,7 @@ import { BLOG_POSTS } from '../data/blogContent';
 import { PHONE_NUMBER } from '../constants';
 import { trackPhoneCall } from '../utils/analytics';
 import WhatsAppButton from '../components/WhatsAppButton';
+import { photo } from '../utils/photo';
 
 const categoryColors: Record<string, string> = {
   'Emergency Tips': 'bg-red-100 text-red-700',
@@ -38,6 +39,8 @@ const Blog: React.FC = () => {
         <meta property="og:description" content="Expert roadside emergency guides and honest auto advice for GTA drivers." />
         <meta property="og:url" content="https://www.ifastroadside.ca/blog" />
         <meta property="og:type" content="website" />
+        <meta property="og:image" content="https://www.ifastroadside.ca/roadside_assistance_help.jpg" />
+        <meta name="twitter:card" content="summary_large_image" />
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       </>
 
@@ -79,7 +82,7 @@ const Blog: React.FC = () => {
             >
               <div className="w-full lg:w-1/2 relative min-h-[300px] lg:min-h-[420px] bg-gray-100 overflow-hidden">
                 <img
-                  src={BLOG_POSTS[0].heroImage}
+                  {...photo(BLOG_POSTS[0].heroImage)}
                   alt={BLOG_POSTS[0].heroImageAlt}
                   className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
@@ -122,7 +125,8 @@ const Blog: React.FC = () => {
               >
                 <div className="relative h-48 bg-gray-100 overflow-hidden">
                   <img
-                    src={post.heroImage}
+                    {...photo(post.heroImage)}
+                    loading="lazy"
                     alt={post.heroImageAlt}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   />

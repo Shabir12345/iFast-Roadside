@@ -45,6 +45,12 @@ const RegionServiceAreaPage: React.FC = () => {
         <meta name="description" content={content.seoDescription} />
         <link rel="canonical" href={`https://www.ifastroadside.ca/service-area/${content.slug}`} />
         <meta name="robots" content="index, follow" />
+        <meta property="og:title" content={content.seoTitle} />
+        <meta property="og:description" content={content.seoDescription} />
+        <meta property="og:url" content={`https://www.ifastroadside.ca/service-area/${content.slug}`} />
+        <meta property="og:image" content="https://www.ifastroadside.ca/roadside_technician_towing.jpg" />
+        <meta property="og:type" content="website" />
+        <meta name="twitter:card" content="summary_large_image" />
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       </>
 

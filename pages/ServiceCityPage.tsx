@@ -9,6 +9,7 @@ import GoogleReviews from '../components/GoogleReviews';
 import { trackPhoneCall } from '../utils/analytics';
 import WhatsAppButton from '../components/WhatsAppButton';
 import { serviceHref } from '../utils/serviceHref';
+import { photo } from '../utils/photo';
 
 // Thin, templated service×city combos deliberately kept OUT of Google's index
 // (noindex, follow) so crawl budget concentrates on the rebuilt "money" pages
@@ -24,7 +25,9 @@ const NOINDEX_COMBOS = new Set<string>([
   // tire-change/pickering, /whitby, /oshawa released 2026-12-09: rebuilt to the
   // E-E-A-T standard (real review quotes, service list, 5 FAQs each).
   'jump-start/ajax', 'jump-start/whitby', 'jump-start/oshawa',
-  'lockout/ajax', 'lockout/whitby', 'lockout/oshawa',
+  // lockout/whitby, /oshawa released 2026-12-10: rebuilt to the E-E-A-T standard
+  // (real review quote, service list, local detail, 5 FAQs each).
+  'lockout/ajax',
   'fuel/scarborough', 'fuel/ajax', 'fuel/whitby', 'fuel/oshawa',
   'towing/scarborough', 'towing/pickering', 'towing/ajax', 'towing/whitby', 'towing/oshawa',
   // North York wave 2b released 2026-08-11: fuel/north-york (924 words, 5 FAQs) and
@@ -132,6 +135,7 @@ const ServiceCityPage: React.FC = () => {
         <meta property="og:url" content={canonical} />
         <meta property="og:image" content={`https://www.ifastroadside.ca${cityData.heroImage}`} />
         <meta property="og:type" content="website" />
+        <meta name="twitter:card" content="summary_large_image" />
         <script type="application/ld+json">{JSON.stringify(serviceLd)}</script>
         <script type="application/ld+json">{JSON.stringify(breadcrumbLd)}</script>
         <script type="application/ld+json">{JSON.stringify(faqLd)}</script>
@@ -207,7 +211,7 @@ const ServiceCityPage: React.FC = () => {
           {/* Image & Trust Stats Half */}
           <div className="w-full lg:w-1/2 relative min-h-[400px] lg:min-h-[600px] bg-gray-100">
             <img
-              src={cityData.heroImage}
+              {...photo(cityData.heroImage)}
               alt={`${service.title} in ${cityData.name}`}
               className="absolute inset-0 w-full h-full object-cover lg:object-center"
             />

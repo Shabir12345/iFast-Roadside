@@ -23,6 +23,7 @@ import GoogleReviews from '../components/GoogleReviews';
 import { trackPhoneCall } from '../utils/analytics';
 import WhatsAppButton from '../components/WhatsAppButton';
 import { useGoogleReviewStats } from '../hooks/useGoogleReviewStats';
+import { photo } from '../utils/photo';
 
 const MobileMechanicLanding: React.FC = () => {
   const serviceId = 'mobile-mechanic';
@@ -96,6 +97,7 @@ const MobileMechanicLanding: React.FC = () => {
         <meta property="og:image" content="https://www.ifastroadside.ca/mobile_mechanic_hero.jpg" />
         <meta property="og:url" content="https://www.ifastroadside.ca/mobile-mechanic" />
         <meta property="og:type" content="website" />
+        <meta name="twitter:card" content="summary_large_image" />
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       </>
 
@@ -172,7 +174,7 @@ const MobileMechanicLanding: React.FC = () => {
             <div className="w-full lg:w-1/2 relative">
               <div className="relative z-10 rounded-[3rem] overflow-hidden shadow-2xl border-8 border-white">
                 <img 
-                  src="/mobile_mechanic_hero.jpg"
+                  {...photo('/mobile_mechanic_hero.jpg')}
                   alt="Professional Mobile Mechanic at work" 
                   className="w-full h-full object-cover aspect-square md:aspect-video lg:aspect-square"
                 />
