@@ -10,6 +10,7 @@ import GoogleReviews from '../components/GoogleReviews';
 import { trackPhoneCall } from '../utils/analytics';
 import WhatsAppButton from '../components/WhatsAppButton';
 import { useGoogleReviewStats } from '../hooks/useGoogleReviewStats';
+import { photo } from '../utils/photo';
 
 const ServicePage: React.FC = () => {
   const { id } = useParams<{ id: string }>();
@@ -158,7 +159,7 @@ const ServicePage: React.FC = () => {
           {/* Image & Trust Stats Half */}
           <div className="w-full lg:w-1/2 relative min-h-[400px] lg:min-h-[600px] bg-gray-100">
              <img 
-               src={contentData.heroImage} 
+               {...photo(contentData.heroImage)} 
                alt={`${title} service professional`}
                className="absolute inset-0 w-full h-full object-cover lg:object-center"
              />

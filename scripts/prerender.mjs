@@ -38,7 +38,7 @@ const NOINDEX_COMBOS = [
   // tire-change/pickering, /whitby, /oshawa released 2026-12-09: rebuilt to the
   // E-E-A-T standard (real review quotes, service list, 5 FAQs each).
   'jump-start/ajax', 'jump-start/whitby', 'jump-start/oshawa',
-  'lockout/ajax', 'lockout/whitby', 'lockout/oshawa',
+  'lockout/ajax',
   'fuel/scarborough', 'fuel/ajax', 'fuel/whitby', 'fuel/oshawa',
   'towing/scarborough', 'towing/pickering', 'towing/ajax', 'towing/whitby', 'towing/oshawa',
   // North York wave 2b RELEASED 2026-08-11. The gate above was "measure the four
@@ -115,7 +115,11 @@ console.log(
   `✓ Schema review stats: ${reviewStats.count} reviews, ${reviewStats.rating}★ (synced ${reviewStats.syncedAt})`
 );
 
+const redirectSources = new Set(
+  (JSON.parse(readFileSync(join(root, 'vercel.json'), 'utf8')).redirects ?? []).map((r) => r.source)
+);
 const failures = [];
+const linkedFrom = {};
 for (const route of routes) {
   const { head, html } = render(route);
 
@@ -127,6 +131,19 @@ for (const route of routes) {
     continue;
   }
 
+  // A route whose data lookup misses renders the in-app "Page Not Found" view,
+  // which would ship as HTTP 200 (a soft 404 Google flags). tire-change/ajax was
+  // lost this way in Dec 2026 while still listed in the sitemap.
+  if (html.includes('>Page Not Found<')) {
+    failures.push(route);
+    console.error(`✗ ${route} rendered "Page Not Found" — its content entry is missing`);
+    continue;
+  }
+  for (const [, href] of html.matchAll(/href="(\/[^"#?]*)"/g)) {
+    const path = href.replace(/\/$/, '') || '/';
+    if (!path.includes('.')) (linkedFrom[path] ??= new Set()).add(route);
+  }
+
   const out = template
     .replace('<div id="root"></div>', `<div id="root">${html}</div>`)
     .replace('</head>', `  ${head}\n</head>`);
@@ -136,6 +153,16 @@ for (const route of routes) {
   mkdirSync(outDir, { recursive: true });
   writeFileSync(join(outDir, 'index.html'), out);
   console.log(`✓ ${route}`);
+}
+
+// Every internal link must point at a page we just built. vercel.json has no
+// SPA fallback, so anything else is a hard 404 on production (Dec 2026: eight
+// such links sat on 42 pages, e.g. /service/24-hour-roadside/<city>).
+const built = new Set(routes);
+for (const [path, from] of Object.entries(linkedFrom)) {
+  if (built.has(path) || redirectSources.has(path)) continue;
+  failures.push(path);
+  console.error(`✗ broken internal link ${path} (on ${from.size} pages, e.g. ${[...from][0]})`);
 }
 
 console.log(`\nPrerendered ${routes.length - failures.length}/${routes.length} routes.`);

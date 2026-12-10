@@ -124,6 +124,9 @@ const ContactPage: React.FC = () => {
         <meta property="og:title" content="Contact iFAST Roadside Assistance" />
         <meta property="og:description" content="24/7 roadside assistance and mobile tire service across the GTA. Call or message us." />
         <meta property="og:url" content={canonical} />
+        <meta property="og:image" content="https://www.ifastroadside.ca/roadside_assistance_help.jpg" />
+        <meta property="og:type" content="website" />
+        <meta name="twitter:card" content="summary_large_image" />
         <script type="application/ld+json">{JSON.stringify(contactLd)}</script>
       </>
 

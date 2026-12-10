@@ -597,6 +597,65 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
         }
       ]
     },
+    ajax: {
+      seoTitle: 'Mobile Tire Change Ajax | 24/7 Flat Tire Repair | iFAST Roadside',
+      seoDescription: 'Flat tire in Ajax? iFAST brings mobile tire repair to your driveway or the 401 shoulder: Harwood, Salem, Pickering Village. 15 min, 24/7. Call for a quote.',
+      keywords: 'mobile tire change Ajax, flat tire repair Ajax, tire change Ajax, mobile tire Harwood, 401 flat tire Ajax, nail in tire Ajax, on-site tire Ajax',
+      h1: 'Mobile Tire Change in Ajax: On-Site Flat Tire Repair',
+      intro: (
+        <>
+          <p className="mb-4">
+            A flat in Ajax shouldn't mean nursing a donut to a shop across town. <strong>{COMPANY_NAME}</strong> brings the tire shop to wherever your car already is: a driveway in Pickering Village, the Ajax GO lot, or the 401 shoulder near Westney, so you skip the tow entirely. Our typical Ajax arrival is <strong>15 minutes</strong>, 24/7, and we'll always give you a real ETA on the call.
+          </p>
+          <p className="mb-4">
+            The van arrives stocked with a plug-patch kit, common 15" to 20" sizes for sedans, SUVs, and light trucks, and a computerized balancer. A tread puncture gets plugged on the spot; a tire that can't be saved gets a real replacement and is balanced before you drive off. <strong>Call {PHONE_NUMBER} for a fast, no-obligation quote.</strong>
+          </p>
+          <InlineCall source="service_city_tire-change_ajax_intro" />
+        </>
+      ),
+      localScenario: (
+        <>
+          <p className="mb-4">
+            Ajax is a city of newer subdivisions, including Nottingham, Audley, Discovery Bay, and Riverside, where there's often no corner tire shop nearby. We fill that gap so you don't have to tow to Whitby or Pickering. Flats here cluster on the 401 eastbound near Westney and Salem (transport debris) and on Harwood's freeze-thaw potholes through the winter and spring.
+          </p>
+          <p className="mb-4">
+            Whether you're stuck in a Central Ajax driveway, at the Durham Centre, or on the shoulder by the Ajax GO Station, we come straight to the spot. The most common call we get is a nail or screw found at a bad time, and a stocked van with the right tools turns that from a lost afternoon into a quick fix.
+          </p>
+        </>
+      ),
+      uniqueAngle: (
+        <>
+          <p className="mb-4">
+            {COMPANY_NAME} is owner-operated, and the name across our {GOOGLE_REVIEWS_COUNT} Google reviews is <strong>Safi</strong>, the owner-technician who picks up the phone and does the work himself. One review sums up the no-tools, fast-fix situation we handle constantly:
+          </p>
+          <p className="mb-4 border-l-4 border-brand-yellow pl-4 italic text-gray-700">
+            "I got a flat tire yesterday and didn't have the right tools with me... From the moment I called until the technician arrived and changed the tire, it took less than 20 minutes!" <strong>(Mohammad Badakhash, verified Google review)</strong>
+          </p>
+          <p className="mb-4">
+            We're licensed and insured, we work damage-free, and that's the whole point of mobile service: you don't need a spare, a jack, or a lug wrench. We carry it all and bring it to your door.
+          </p>
+        </>
+      ),
+      priceNote: 'We give you the price up front on the call, before the van rolls, with no hidden distance fees, no after-hours premium, no "out of zone" surcharge in Ajax. Customers consistently call our pricing fair. Call for a fast, no-obligation quote.',
+      faqs: [
+        {
+          question: 'How fast can you reach me for a flat in Ajax?',
+          answer: 'Typical Ajax arrival is 15 minutes from call to van on-site. We give you a live ETA when you call.'
+        },
+        {
+          question: 'Do you carry the tools and a tire if I don\'t have a spare?',
+          answer: 'Yes, that\'s the whole point of mobile service. We carry common 15" to 20" sizes, a plug-patch kit, and a computerized balancer. If your exact size isn\'t on the van, we plug or patch the original, mount your spare, or pre-order your tire so you\'re not stranded.'
+        },
+        {
+          question: 'Do you work in Ajax subdivision driveways?',
+          answer: 'Yes. We service every neighborhood from Pickering Village to Audley, Nottingham, Discovery Bay, and Riverside, plus the Ajax GO and Durham Centre lots. If your driveway fits a van, we can do the work there.'
+        },
+        {
+          question: 'What does a flat repair or tire change cost in Ajax?',
+          answer: 'We give you the exact price on the call before we dispatch, so there are no surprises when we arrive. A plug or patch of a tread puncture is the fastest, and a full replacement is quoted before we start. Customers consistently describe our pricing as fair. Call ' + PHONE_NUMBER + ' for a quick quote.'
+        }
+      ]
+    },
     whitby: {
       seoTitle: 'Mobile Tire Service Whitby & Brooklin | Flat Tire Repair 24/7 | iFAST',
       seoDescription: 'Mobile flat tire repair, tire change and on-site replacement across Whitby and Brooklin, including the 401, 407 and 412. 15 min arrival, 24/7. Call iFAST.',
@@ -1307,17 +1366,17 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
       ]
     },
     whitby: {
-      seoTitle: 'Car Lockout Service Whitby & Brooklin | 24/7 Unlock | iFAST Roadside',
-      seoDescription: 'Locked out of your car in Whitby or Brooklin? 24/7 damage-free unlock service. Port Whitby, Downtown, Thickson, Brooklin covered. 15 min arrival.',
-      keywords: 'car lockout Whitby, locked keys in car Whitby, car unlock Whitby, lockout Brooklin, 24 hour lockout Whitby, Whitby GO lockout',
-      h1: 'Car Lockout Service in Whitby: Mobile Unlock for Whitby & Brooklin',
+      seoTitle: 'Car Lockout Whitby & Brooklin | 24/7 Damage-Free Unlock | iFAST',
+      seoDescription: 'Locked out in Whitby or Brooklin? iFAST opens your car damage-free, 24/7, no membership: Whitby GO, Thickson Rd, Port Whitby. 15 min arrival. Call now.',
+      keywords: 'car lockout Whitby, locked keys in car Whitby, car unlock Whitby, lockout Brooklin, 24 hour lockout Whitby, Whitby GO lockout, keys locked in trunk Whitby',
+      h1: 'Car Lockout Service in Whitby: 24/7 Damage-Free Unlock for Whitby & Brooklin',
       intro: (
         <>
           <p className="mb-4">
-            Locked out of your car in Whitby or Brooklin? <strong>{COMPANY_NAME}</strong> runs mobile lockout service across the entire town with a typical <strong>15 minute</strong> ETA. Damage-free unlock tools (airbag wedges, long-reach rods) handle almost every sedan, SUV, and light truck on the road.
+            Keys on the seat and the doors locked: at the Whitby GO lot, a Thickson Road plaza, or your own driveway in Williamsburg or Brooklin? <strong>{COMPANY_NAME}</strong> comes to wherever the car is and opens it without a scratch, with a typical <strong>15 minute</strong> arrival anywhere in Whitby and Brooklin, 24/7. No membership and nothing to sign up for: you pay only for the unlock.
           </p>
           <p className="mb-4">
-            Once we arrive, most unlocks are 5 minutes or less. We verify ownership before opening the door for your protection.
+            We use an inflatable air wedge and a long-reach tool made for modern doors: no slim-jims, no broken glass, no bent frames or torn weatherstripping. Once we're on site, most unlocks take a few minutes. <strong>Call {PHONE_NUMBER} for a fast, no-obligation quote.</strong>
           </p>
           <InlineCall source="wh_lock_intro" />
         </>
@@ -1325,46 +1384,75 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
       localScenario: (
         <>
           <p className="mb-4">
-            Typical Whitby lockout calls: Whitby GO and Thickson GO commuter lots, the Thickson Road big-box plazas, downtown Whitby gym and restaurant parking, Port Whitby waterfront parking, and Brooklin residential driveways. We see a clear weekend spike at the commercial strips.
+            Whitby lockouts follow the commute. Weekday mornings it's the Whitby GO Station lot, keys left in the car while the train is boarding. Evenings and weekends it moves to the Thickson Road and Taunton Road big-box plazas, the gyms and restaurants downtown around Brock and Dundas, and the waterfront parking at Port Whitby and the marina.
           </p>
           <p className="mb-4">
-            Brooklin is a regular stop: we don't treat it as "out of zone" like some providers do. Expect 15 minute ETAs in Brooklin.
+            Up in Brooklin, along Baldwin Street, Winchester Road and the newer subdivisions, it's usually a fob left inside on a quick stop or a car that locked itself with the engine running. Some providers treat Brooklin as out of zone. We don't: Brooklin gets the same 15 minute target and the same price as central Whitby.
+          </p>
+          <p className="mb-4">
+            Lockout jobs we handle across Whitby and Brooklin:
+          </p>
+          <ul className="list-disc pl-6 mb-4 space-y-2">
+            <li><strong>Keys locked in the car:</strong> doors opened damage-free, sedans, SUVs, minivans and pickups.</li>
+            <li><strong>Keys locked in the trunk:</strong> we open the cabin so you can use the trunk release or fold the seats.</li>
+            <li><strong>Car locked with the engine running:</strong> a priority call, since the car is burning fuel and unattended.</li>
+            <li><strong>Child or pet locked inside:</strong> call 911 first if anyone is in danger, then call us. We treat these as top priority.</li>
+            <li><strong>Fob locked inside or dead fob:</strong> we get you in so you can use the backup key slot or start sequence.</li>
+          </ul>
+          <p className="mb-4">
+            Before we open anything, we check photo ID against the registration, so nobody but the owner drives away with the car.
           </p>
         </>
       ),
       uniqueAngle: (
-        <p className="mb-4">
-          Brooklin residents are often told by other services that they're too far for mobile lockout. We cover Brooklin as standard, and we price it the same as central Whitby.
-        </p>
+        <>
+          <p className="mb-4">
+            {COMPANY_NAME} is owner-operated. The name you'll see across our {GOOGLE_REVIEWS_COUNT} Google reviews is <strong>Safi</strong>, the owner-technician who answers the phone and does the work himself. One lockout customer put it simply:
+          </p>
+          <p className="mb-4 border-l-4 border-brand-yellow pl-4 italic text-gray-700">
+            "Got locked out of my car and the guy was there in a flash and got it sorted out. Genuine rates as well." <strong>(Uddhav Reen, verified Google review)</strong>
+          </p>
+          <p className="mb-4">
+            We're licensed and insured, we guarantee a <strong>damage-free unlock</strong>, and if a car can't be opened safely without damage, we won't force it. That's the difference between a trained technician and someone with a coat hanger.
+          </p>
+        </>
       ),
-      priceNote: 'Standard East GTA flat rate. Whitby and Brooklin are the same price: we don\'t bill "further from base" surcharges.',
+      priceNote: 'We give you the price up front on the call, before we dispatch. Whitby and Brooklin are the same flat rate: no "further from base" surcharge, no after-hours premium, no hourly billing and no membership. Call for a fast, no-obligation quote.',
       faqs: [
         {
-          question: 'Do you service Brooklin for lockouts?',
-          answer: 'Yes, every day. Brooklin lockout calls get a 15 minute ETA and our standard flat rate: no distance penalty.'
+          question: 'How fast can you get to me in Whitby or Brooklin?',
+          answer: 'Our typical arrival is 15 minutes anywhere in Whitby and Brooklin, 24/7. We give you a live ETA when you call, not a guess.'
         },
         {
-          question: 'What about commercial vehicles in Whitby industrial parks?',
-          answer: 'We handle most light-commercial vehicles. For heavy trucks or very specialized vehicles, tell us the make/model/year on the call and we\'ll confirm before dispatch.'
+          question: 'Can you unlock my car at the Whitby GO Station?',
+          answer: 'Yes. The Whitby GO lot is one of our most common lockout addresses, mostly during the morning commute. Tell us your row or the nearest entrance and we come straight to the car.'
         },
         {
-          question: 'Is the price higher after midnight?',
-          answer: 'No. Whitby lockouts are flat-rate 24/7: same price at 3 AM as at 3 PM.'
+          question: 'Will unlocking my car damage the door or window?',
+          answer: 'No. We use an air wedge and a long-reach tool made for modern vehicles: no slim-jims, no broken glass, no torn weatherstripping. We are insured on every unlock, and if a car cannot be opened safely without damage, we will not force it.'
+        },
+        {
+          question: 'Is it more expensive at night or in Brooklin?',
+          answer: 'No. Whitby and Brooklin lockouts are the same flat rate 24/7: the same price at 3 AM as at 3 PM, and the same in Brooklin as in downtown Whitby. Call ' + PHONE_NUMBER + ' for a quote.'
+        },
+        {
+          question: 'What ID do you need before unlocking?',
+          answer: 'Photo ID that matches the vehicle registration, or rental or company documents for those vehicles. If your ID is locked inside, we open the car and check it before you drive away.'
         }
       ]
     },
     oshawa: {
-      seoTitle: 'Car Lockout Service Oshawa | 24/7 Mobile Unlock | iFAST Roadside',
-      seoDescription: '24/7 car lockout in Oshawa. Damage-free unlock across Downtown, Samac, Vanier, UOIT, Oshawa Centre. 15 min arrival. Call iFAST.',
-      keywords: 'car lockout Oshawa, locked keys in car Oshawa, car unlock Oshawa, UOIT lockout, Durham College lockout, Oshawa Centre lockout',
-      h1: 'Car Lockout Service in Oshawa: 15 Min ETA Mobile Unlock',
+      seoTitle: 'Car Lockout Oshawa | 24/7 Damage-Free Unlock | iFAST Roadside',
+      seoDescription: 'Locked out in Oshawa? iFAST opens your car damage-free, 24/7, no membership: Ontario Tech, Durham College, Oshawa Centre, downtown. 15 min arrival.',
+      keywords: 'car lockout Oshawa, locked keys in car Oshawa, car unlock Oshawa, Ontario Tech lockout, UOIT lockout, Durham College lockout, Oshawa Centre lockout, 24 hour lockout Oshawa',
+      h1: 'Car Lockout Service in Oshawa: 24/7 Damage-Free Mobile Unlock',
       intro: (
         <>
           <p className="mb-4">
-            Locked out of your car in Oshawa? <strong>{COMPANY_NAME}</strong> dispatches mobile lockout service with a typical <strong>15 minute</strong> ETA. Once we arrive, most Oshawa unlocks are complete in 5 minutes or less.
+            Locked your keys in the car at Ontario Tech, the Oshawa Centre, or outside your place in Samac or Vanier? <strong>{COMPANY_NAME}</strong> comes to the car and opens it without a scratch, with a typical <strong>15 minute</strong> arrival across Oshawa, 24/7. No membership and no hourly billing: one up-front price for the unlock.
           </p>
           <p className="mb-4">
-            Damage-free tools, ID verification before unlocking, no hourly billing, just a flat rate and transparent timing.
+            We use an inflatable air wedge and a long-reach tool made for modern doors: no slim-jims, no broken glass, no damaged seals. Once we arrive, most unlocks take a few minutes. <strong>Call {PHONE_NUMBER} for a fast, no-obligation quote.</strong>
           </p>
           <InlineCall source="os_lock_intro" />
         </>
@@ -1372,31 +1460,60 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
       localScenario: (
         <>
           <p className="mb-4">
-            Common Oshawa lockout patterns: UOIT/Durham College student lots, Oshawa Centre parking, downtown Oshawa (King, Simcoe), the industrial zone near the GM complex, and Samac/Vanier residential driveways. Weekend nights bring heavy student lockout volume.
+            North Oshawa is student territory, and the campus lots at Ontario Tech University (formerly UOIT) and Durham College on Simcoe Street North are regular lockout addresses, with a spike on weekend nights. For a student without a spare key or a ride home, a mobile unlock is far faster and cheaper than a tow to a dealer. We've worked alongside campus security before and know the routine.
           </p>
           <p className="mb-4">
-            For UOIT/Durham College students without backup rides, a mobile unlock is vastly faster and cheaper than a tow to a shop.
+            Further south, the calls come from the Oshawa Centre and the plazas along King Street West, downtown around King and Simcoe, the Oshawa GO Station, the industrial area near the GM plant, and residential driveways in Samac, Vanier, Taunton and Windfields.
+          </p>
+          <p className="mb-4">
+            Lockout jobs we handle across Oshawa:
+          </p>
+          <ul className="list-disc pl-6 mb-4 space-y-2">
+            <li><strong>Keys locked in the car:</strong> doors opened damage-free, sedans, SUVs, minivans and pickups.</li>
+            <li><strong>Keys locked in the trunk:</strong> we open the cabin so you can use the trunk release or fold the seats.</li>
+            <li><strong>Car locked with the engine running:</strong> a priority call, since the car is burning fuel and unattended.</li>
+            <li><strong>Child or pet locked inside:</strong> call 911 first if anyone is in danger, then call us. We treat these as top priority.</li>
+            <li><strong>Light commercial vehicles:</strong> most vans and work trucks. Give us the make, model and year and we'll confirm before we roll.</li>
+          </ul>
+          <p className="mb-4">
+            Before we open anything, we check photo ID against the registration, so nobody but the owner drives away with the car.
           </p>
         </>
       ),
       uniqueAngle: (
-        <p className="mb-4">
-          Students in Oshawa often face 2-3 hour waits with national roadside providers for a lockout. Our 15 min Oshawa ETA beats that, and our flat rate beats per-hour locksmith quotes.
-        </p>
+        <>
+          <p className="mb-4">
+            {COMPANY_NAME} is owner-operated. The name you'll see across our {GOOGLE_REVIEWS_COUNT} Google reviews is <strong>Safi</strong>, the owner-technician who answers the phone and does the work himself. Lockout customers keep mentioning the same two things, speed and price:
+          </p>
+          <p className="mb-4 border-l-4 border-brand-yellow pl-4 italic text-gray-700">
+            "Had myself locked out of my car, called this company arrived fast and fair price." <strong>(Heng Tho, verified Google review)</strong>
+          </p>
+          <p className="mb-4">
+            National roadside programs can leave you waiting hours for a lockout on a busy night. We're licensed and insured, we guarantee a <strong>damage-free unlock</strong>, and if a car can't be opened safely without damage, we won't force it.
+          </p>
+        </>
       ),
-      priceNote: 'Oshawa has a small distance adjustment on our standard lockout rate. Quoted before dispatch, with no surprises.',
+      priceNote: 'Oshawa has a small distance adjustment on our standard lockout rate, and we tell you the full price on the call before we dispatch. No hourly billing, no after-hours premium and no membership. Call for a fast, no-obligation quote.',
       faqs: [
         {
-          question: 'Do you really service Oshawa from Scarborough?',
-          answer: 'Yes. We do Oshawa lockouts routinely with a typical 15 min ETA.'
+          question: 'How fast can you get to me in Oshawa?',
+          answer: 'Our typical arrival is 15 minutes anywhere in Oshawa, 24/7. We give you a live ETA when you call.'
         },
         {
-          question: 'Can you help at UOIT / Durham College?',
-          answer: 'Yes. Student parking lots at UOIT North Campus and Durham College are regular service addresses. We\'ve worked with campus security before and have no issues.'
+          question: 'Can you help at Ontario Tech or Durham College?',
+          answer: 'Yes. The North Oshawa campus lots at Ontario Tech University and Durham College are regular service addresses. Tell us the lot and we come straight to the car. We have worked alongside campus security before.'
         },
         {
-          question: 'What about Oshawa Centre mall parking lockouts?',
-          answer: 'Common call. We\'ll coordinate with mall security on arrival and do the unlock without drama.'
+          question: 'Will unlocking my car damage the door or window?',
+          answer: 'No. We use an air wedge and a long-reach tool made for modern vehicles: no slim-jims, no broken glass, no torn weatherstripping. We are insured on every unlock, and if a car cannot be opened safely without damage, we will not force it.'
+        },
+        {
+          question: 'How much does a car lockout cost in Oshawa?',
+          answer: 'We quote the full price on the call before we dispatch. Oshawa carries a small distance adjustment on our standard rate, with no hourly billing and no after-hours premium. Call ' + PHONE_NUMBER + ' for a quote.'
+        },
+        {
+          question: 'What ID do you need before unlocking?',
+          answer: 'Photo ID that matches the vehicle registration, or rental or company documents for those vehicles. If your ID is locked inside, we open the car and check it before you drive away.'
         }
       ]
     }
