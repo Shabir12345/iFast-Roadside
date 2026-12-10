@@ -38,7 +38,7 @@ export const REGION_CONTENT: Record<string, RegionContent> = {
     name: 'East GTA',
     seoTitle: '24/7 Roadside Assistance East GTA | Pickering, Ajax, Whitby, Oshawa',
     seoDescription:
-      "The East GTA is our home base and fastest-response zone: Pickering, Ajax, Whitby, Oshawa, and Scarborough, with 15-30 min ETAs. Part of our GTA-wide 24/7 roadside and mobile tire coverage.",
+      "The East GTA is our home base and fastest-response zone: Pickering, Ajax, Whitby, Oshawa, and Scarborough, with 15 min ETAs. Part of our GTA-wide 24/7 roadside and mobile tire coverage.",
     bannerLabel: 'East GTA Home Base:',
     bannerText: (
       <>
@@ -49,15 +49,15 @@ export const REGION_CONTENT: Record<string, RegionContent> = {
         and we now cover the whole GTA, from Toronto to the West End.
       </>
     ),
-    heroBadge: 'Local Dispatch (ETA 15-30 Mins)',
+    heroBadge: 'Local Dispatch (ETA 15 Mins)',
     h1Region: 'East GTA Mobile Team',
     heroIntro: (
       <>
-        Stuck in <strong className="text-brand-dark">Pickering, Ajax, Whitby, Oshawa, or Scarborough</strong>? Our local units are stationed across the East side and typically reach you in about 30 minutes. Don't wait hours for an out-of-town tow.
+        Stuck in <strong className="text-brand-dark">Pickering, Ajax, Whitby, Oshawa, or Scarborough</strong>? Our local units are stationed across the East side and typically reach you in about 15 minutes. Don't wait hours for an out-of-town tow.
       </>
     ),
     checkmarks: ['Local East GTA Drivers', 'No Hidden "Out of Zone" Fees', '5-Star Rated Service'],
-    responseTime: '< 30 Mins',
+    responseTime: '15 Mins',
     citiesCovered: ['Scarborough', 'Pickering', 'Ajax', 'Whitby', 'Oshawa'],
     servicesHeading: 'What we do in the East End',
     servicesSubtext: (

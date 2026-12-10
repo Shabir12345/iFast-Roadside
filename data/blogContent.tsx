@@ -30,7 +30,7 @@ const BlogCTA = ({ source }: { source: string }) => (
           label="WhatsApp Us"
         />
       </div>
-      <p className="text-white/50 text-xs mt-3">Average arrival: 15 to 30 min · Pickering · Ajax · Whitby · Oshawa · Scarborough</p>
+      <p className="text-white/50 text-xs mt-3">Average arrival: 15 min · Pickering · Ajax · Whitby · Oshawa · Scarborough</p>
     </div>
   </div>
 );
@@ -63,7 +63,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: 'Flat Tire on the 401? Here\'s Exactly What to Do (East GTA\'s Fastest Response)',
     excerpt: 'A blowout at highway speed is one of the most dangerous moments a driver can face. Here\'s the exact step-by-step survival guide for flat tires on the 401, 412, and 407 in East GTA, and why calling a mobile tire specialist is safer than changing it yourself.',
     seoTitle: 'Flat Tire on the 401? What to Do + East GTA\'s Fastest Roadside Tire Service | iFAST',
-    seoDescription: 'Blown a tire on the 401 near Pickering, Ajax, or Oshawa? Read our step-by-step highway flat tire guide, then call iFAST for a 15-30 minute mobile tire response across East GTA.',
+    seoDescription: 'Blown a tire on the 401 near Pickering, Ajax, or Oshawa? Read our step-by-step highway flat tire guide, then call iFAST for a 15 minute mobile tire response across East GTA.',
     keywords: 'flat tire 401, blowout highway Ontario, flat tire Pickering, flat tire Ajax, emergency tire service East GTA, tire blowout Oshawa, roadside tire repair Whitby, what to do flat tire highway Ontario',
     category: 'Emergency Tips',
     publishDate: '2026-05-04',
@@ -167,7 +167,7 @@ export const BLOG_POSTS: BlogPost[] = [
             <ol className="space-y-4 mb-6">
               {[
                 { step: 'You call, we dispatch instantly', desc: 'Our dispatcher identifies your location using the cell tower your call is hitting. You don\'t need to know the exact highway marker.' },
-                { step: 'Nearest unit is routed to you', desc: 'We have units pre-positioned across Pickering, Ajax, Whitby, and Oshawa. Average response time on the 401 corridor is 15 to 30 minutes.' },
+                { step: 'Nearest unit is routed to you', desc: 'We have units pre-positioned across Pickering, Ajax, Whitby, and Oshawa. Average response time on the 401 corridor is 15 minutes.' },
                 { step: 'We set up a safe work zone', desc: 'Our vans arrive with roof-mounted amber strobes, reflective cones, and high-viz gear. We create a buffer between you and traffic.' },
                 { step: 'We mount a new tire (not just a spare)', desc: 'We carry a range of common tire sizes on the van. In most cases, we mount a proper full-size tire, not a 50 km/h-limited donut.' },
                 { step: 'We balance and pressure-check', desc: 'Every tire we install is balanced on our onboard digital balancer. We reset your TPMS sensor light before we leave.' },
@@ -194,11 +194,11 @@ export const BLOG_POSTS: BlogPost[] = [
             </p>
             <div className="grid sm:grid-cols-3 gap-3 mb-6">
               {[
-                { city: 'Pickering', highway: 'Hwy 401 (Exit 394 to 401)', eta: '15 to 20 min' },
-                { city: 'Ajax', highway: 'Hwy 401 (Exit 410 to 412)', eta: '15 to 25 min' },
-                { city: 'Whitby', highway: 'Hwy 401 (Exit 419 to 425)', eta: '20 to 25 min' },
-                { city: 'Oshawa', highway: 'Hwy 401 (Exit 431 to 438)', eta: '20 to 30 min' },
-                { city: 'Scarborough', highway: 'Hwy 401 (Exit 375 to 390)', eta: '20 to 30 min' },
+                { city: 'Pickering', highway: 'Hwy 401 (Exit 394 to 401)', eta: '15 min' },
+                { city: 'Ajax', highway: 'Hwy 401 (Exit 410 to 412)', eta: '15 min' },
+                { city: 'Whitby', highway: 'Hwy 401 (Exit 419 to 425)', eta: '15 min' },
+                { city: 'Oshawa', highway: 'Hwy 401 (Exit 431 to 438)', eta: '15 min' },
+                { city: 'Scarborough', highway: 'Hwy 401 (Exit 375 to 390)', eta: '15 min' },
                 { city: '407 / 412', highway: 'Full Durham stretch', eta: '25 to 35 min' },
               ].map(c => (
                 <div key={c.city} className="bg-brand-dark text-white p-4 rounded-xl text-center">
@@ -342,7 +342,7 @@ export const BLOG_POSTS: BlogPost[] = [
                   <li>Stay warm. Get inside a nearby building</li>
                   <li>Call iFAST for a professional damage-free unlock</li>
                   <li>We use non-marring tools that won't scratch door panels or weather seals</li>
-                  <li>Typical arrival in East GTA: 20 to 35 min</li>
+                  <li>Typical arrival in East GTA: 15 min</li>
                 </ul>
               </div>
             </div>
@@ -542,7 +542,7 @@ export const BLOG_POSTS: BlogPost[] = [
             </p>
             <ul className="space-y-3 mb-6">
               {[
-                { pro: 'Speed for local emergencies', detail: 'iFAST\'s East GTA focus means 15 to 30 min response versus the 45 to 90 min CAA average in peak periods. In a January snowstorm on the 401, that difference is not trivial.' },
+                { pro: 'Speed for local emergencies', detail: 'iFAST\'s East GTA focus means 15 min response versus the 45 to 90 min CAA average in peak periods. In a January snowstorm on the 401, that difference is not trivial.' },
                 { pro: 'No membership required', detail: 'You pay only when you need service. If you never break down, you pay nothing. The average driver has 1 to 2 roadside incidents per year, and the math for low-incident drivers favours pay-per-use.' },
                 { pro: 'Mobile mechanic capability', detail: 'iFAST\'s mobile mechanics can diagnose and repair your car on-site. CAA dispatches a tow. They can\'t fix your car.' },
                 { pro: 'Full tire service', detail: 'iFAST mounts, balances, and installs proper tires on-site. CAA typically installs your donut spare, which is limited to 80 km/h and 80 km.' },
@@ -1123,7 +1123,7 @@ export const BLOG_POSTS: BlogPost[] = [
                 { city: 'Ajax', note: 'Durham Region' },
                 { city: 'Whitby', note: 'Durham Region' },
                 { city: 'Oshawa', note: 'Hwy 401 & 407' },
-                { city: 'East GTA', note: '15 to 30 min ETA' },
+                { city: 'East GTA', note: '15 min ETA' },
               ].map(c => (
                 <div key={c.city} className="bg-brand-dark text-white p-4 rounded-xl text-center">
                   <p className="font-black text-brand-yellow">{c.city}</p>
@@ -1324,7 +1324,7 @@ export const BLOG_POSTS: BlogPost[] = [
                 { city: 'Ajax', note: 'Durham Region' },
                 { city: 'Whitby', note: 'Durham Region' },
                 { city: 'Oshawa', note: 'Hwy 401 & 407' },
-                { city: 'East GTA', note: '15 to 30 min ETA' },
+                { city: 'East GTA', note: '15 min ETA' },
               ].map(c => (
                 <div key={c.city} className="bg-brand-dark text-white p-4 rounded-xl text-center">
                   <p className="font-black text-brand-yellow">{c.city}</p>
@@ -1341,7 +1341,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { question: 'My car won\'t start. How do I know if it\'s the battery?', answer: 'Listen to the sound when you turn the key. Rapid clicking almost always means a dead battery. A slow, groaning crank means the battery is dying. One click or total silence could be the battery, a corroded connection, or the starter, which is why iFAST technicians test the battery before recommending anything.' },
       { question: 'Should I boost my car battery or replace it?', answer: 'Boost it if there\'s a clear one-time cause (lights left on, car sat unused) and the battery is under about 3 years old. Replace it if this is your second boost in a month, the battery is 4 to 5+ years old, it cranks slowly even in warm weather, or the case is swollen. A boost starts the car. It doesn\'t fix a battery that\'s reached the end of its life.' },
       { question: 'Do you really come out at 2 a.m. for a dead battery?', answer: 'Yes. iFAST runs 24/7 across Pickering, Ajax, Whitby, Oshawa, and Scarborough. One of our five-star reviews is from a driver who called around 2 a.m. and had a technician on site in 15 minutes.' },
-      { question: 'How long does a battery boost take?', answer: 'The boost itself takes a few minutes once we arrive, and we typically reach you in 15 to 30 minutes anywhere in the East GTA. We also test the battery so you know whether it will hold a charge or needs replacing soon.' },
+      { question: 'How long does a battery boost take?', answer: 'The boost itself takes a few minutes once we arrive, and we typically reach you in 15 minutes anywhere in the East GTA. We also test the battery so you know whether it will hold a charge or needs replacing soon.' },
       { question: 'Why did my car battery die in winter?', answer: 'Cold weather is usually the trigger, not the cause. Summer heat degrades the battery internally; then the first cold snap cuts its cranking power roughly in half while the engine demands more power to turn over thickened oil. Batteries that were quietly weakened all summer fail on the first −15°C morning.' },
       { question: 'Will you tell me the price before doing the work?', answer: 'Yes. We walk you through what we found, your options, and the cost before any work starts. Customers regularly mention our transparency in reviews. You decide, fully informed, before we touch the car.' },
     ]
@@ -1515,7 +1515,7 @@ export const BLOG_POSTS: BlogPost[] = [
                 { city: 'Ajax', note: 'Durham Region' },
                 { city: 'Whitby', note: 'Durham Region' },
                 { city: 'Oshawa', note: 'Hwy 401 & 407' },
-                { city: 'East GTA', note: '15 to 30 min ETA' },
+                { city: 'East GTA', note: '15 min ETA' },
               ].map(c => (
                 <div key={c.city} className="bg-brand-dark text-white p-4 rounded-xl text-center">
                   <p className="font-black text-brand-yellow">{c.city}</p>
@@ -1529,7 +1529,7 @@ export const BLOG_POSTS: BlogPost[] = [
       }
     ],
     faqs: [
-      { question: 'I\'m locked out of my car. How fast can you get here?', answer: 'iFAST typically arrives in 15 to 30 minutes anywhere in Pickering, Ajax, Whitby, Oshawa, or Scarborough, 24/7. Customers describe it as "fast" and "there in a flash" in their Google reviews.' },
+      { question: 'I\'m locked out of my car. How fast can you get here?', answer: 'iFAST typically arrives in 15 minutes anywhere in Pickering, Ajax, Whitby, Oshawa, or Scarborough, 24/7. Customers describe it as "fast" and "there in a flash" in their Google reviews.' },
       { question: 'Will unlocking my car damage the door or paint?', answer: 'No. Professional lockout tools (a protective wedge and a coated long-reach tool) open the door without bending the frame, tearing the weatherstripping, or touching the paint. That\'s the key difference from DIY tricks like coat hangers and slim jims, which regularly cause hundreds of dollars in damage.' },
       { question: 'My keys are locked in the trunk. Can you still get them?', answer: 'Yes. On most modern vehicles, once the cabin is open we can reach the keys through the interior trunk release or the folding rear seats. One damage-free unlock solves the whole problem.' },
       { question: 'What should I do if my child or pet is locked in the car?', answer: 'Call 911 first, always. A car\'s interior heats to dangerous temperatures within minutes on a warm day, and first responders will break a window if needed, which is exactly the right call. Property is replaceable.' },
@@ -1729,7 +1729,7 @@ export const BLOG_POSTS: BlogPost[] = [
                 { city: 'Ajax', note: 'Durham Region' },
                 { city: 'Whitby', note: 'Durham Region' },
                 { city: 'Oshawa', note: 'Hwy 401 & 407' },
-                { city: 'East GTA', note: '15 to 30 min ETA' },
+                { city: 'East GTA', note: '15 min ETA' },
               ].map(c => (
                 <div key={c.city} className="bg-brand-dark text-white p-4 rounded-xl text-center">
                   <p className="font-black text-brand-yellow">{c.city}</p>
@@ -1747,7 +1747,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     faqs: [
       { question: 'Can a punctured tire be patched?', answer: 'Usually, yes. If the puncture is in the tread (the flat part that touches the road), is smaller than about 6 mm (a standard nail or screw) and the tire wasn\'t driven on while flat, a proper patch is a safe, permanent repair. Sidewall damage or a puncture on the tire\'s shoulder cannot be patched safely and means replacement.' },
-      { question: 'How long does a mobile tire patch take in Scarborough?', answer: 'iFAST typically arrives in 15 to 30 minutes anywhere in Scarborough and the East GTA, and the patch itself usually takes about 30 minutes on-site. Most drivers are back on the road within the hour, like our customer at Port Union and Kingston Rd.' },
+      { question: 'How long does a mobile tire patch take in Scarborough?', answer: 'iFAST typically arrives in 15 minutes anywhere in Scarborough and the East GTA, and the patch itself usually takes about 30 minutes on-site. Most drivers are back on the road within the hour, like our customer at Port Union and Kingston Rd.' },
       { question: 'Is a patched tire safe to drive on?', answer: 'Yes. A professional patch seals the puncture and restores the tire\'s inner liner, and is considered a permanent repair for that puncture. A patched tire done right will safely run out the rest of its normal tread life.' },
       { question: 'What\'s the difference between a tire patch and a plug?', answer: 'A string plug is pushed into the hole from the outside: it\'s a temporary roadside fix, good enough to get you to a proper repair. A patch seals the puncture from inside the tire, which is the repair method tire manufacturers endorse as permanent. iFAST repairs flats properly so you don\'t have to think about that puncture again.' },
       { question: 'Do you come to my location for a flat tire in Scarborough?', answer: 'Yes. iFAST is a mobile service: we patch and repair flat tires at your home, workplace, parking lot, or roadside across Scarborough (including Port Union, West Hill, and the Kingston Rd corridor), Pickering, Ajax, Whitby, and Oshawa, 24/7. Call +1 844-814-0070.' },
@@ -1949,7 +1949,7 @@ export const BLOG_POSTS: BlogPost[] = [
                 { city: 'Whitby', note: 'Durham Region' },
                 { city: 'Oshawa', note: 'Hwy 401 & 407' },
                 { city: 'Scarborough', note: 'Kingston Rd & the 401' },
-                { city: 'East GTA', note: '15 to 30 min ETA' },
+                { city: 'East GTA', note: '15 min ETA' },
               ].map(c => (
                 <div key={c.city} className="bg-brand-dark text-white p-4 rounded-xl text-center">
                   <p className="font-black text-brand-yellow">{c.city}</p>
@@ -1966,7 +1966,7 @@ export const BLOG_POSTS: BlogPost[] = [
       }
     ],
     faqs: [
-      { question: 'How fast can you boost a dead battery in Ajax?', answer: 'iFAST typically arrives in 15 to 30 minutes anywhere in Ajax and the East GTA, including busy corridors like Taunton Rd and Salem Rd. The boost itself takes only a few minutes once we\'re on-site, so most drivers are moving again within the half hour.' },
+      { question: 'How fast can you boost a dead battery in Ajax?', answer: 'iFAST typically arrives in 15 minutes anywhere in Ajax and the East GTA, including busy corridors like Taunton Rd and Salem Rd. The boost itself takes only a few minutes once we\'re on-site, so most drivers are moving again within the half hour.' },
       { question: 'Will my battery recharge itself after a boost?', answer: 'Partially, yes, if you let it. After a boost, drive for at least 30 minutes continuously (or let the engine run for about 45) so the alternator can put real charge back into the battery. But a boost only restores charge; if the battery itself is worn out, it will die again and needs replacement.' },
       { question: 'How do I know if I need a boost or a new battery?', answer: 'A one-time death with a clear cause (lights left on, short trips, car sat unused) usually just needs a boost. Slow cranking, dim lights, a battery over 3 to 4 years old, or needing more than one boost in a short period all point to replacement. When we boost your car, we\'ll tell you honestly which side of the line your battery is on, with no pressure to buy anything that day.' },
       { question: 'Do you replace car batteries at my home in Ajax?', answer: 'Yes. iFAST does mobile battery replacement at your home, workplace, or roadside across Ajax, Pickering, Whitby, Oshawa, and Scarborough. We bring the correct battery for your vehicle, install it on-site, and take the old one away for recycling, exactly what we did for this customer in his own driveway.' },

@@ -152,7 +152,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
       { question: 'Are your mobile mechanics certified?', answer: 'Yes, all our technicians are fully certified with years of experience in both shop and field environments. We use professional-grade equipment and follow manufacturer-specific repair procedures.' },
       { question: 'Do you offer a warranty on mobile repairs?', answer: 'Absolutely. We stand behind our work with a comprehensive warranty on both parts and labor, giving you peace of mind that your repair is done right.' },
       { question: 'Can you work on my car in a condo or apartment parking lot?', answer: 'In most cases, yes. We are experienced in working in tight spaces and low-clearance garages across Scarborough and Pickering. As long as we have enough room to safely access the vehicle, we can do the job.' },
-      { question: 'How fast can you arrive for an emergency repair?', answer: 'We aim for a 30-60 minute arrival time for emergency diagnostic calls in Pickering, Ajax, and Whitby. We are available 24/7 for urgent mechanical issues.' },
+      { question: 'How fast can you arrive for an emergency repair?', answer: 'We aim for a 15 minute arrival time for emergency diagnostic calls in Pickering, Ajax, and Whitby. We are available 24/7 for urgent mechanical issues.' },
     ]
   },
   'tire-change': {
@@ -297,21 +297,21 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
             <p className="mb-4">
               We're based in Scarborough at <strong>20 Antrim Crescent (M1P 4N3)</strong>, which gives us the tightest arrival times in the East End. We know where flats happen here, because we work these roads every day.
             </p>
-            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Scarborough, 15 to 25 min (home base, fastest)</h3>
+            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Scarborough, 15 min (home base)</h3>
             <p className="mb-4 text-gray-700">
               From Agincourt and Malvern to Woburn, Cliffside, Birchmount, and Guildwood, we're minutes away. The trouble spots we see most are the 401 eastbound merge at Markham Road (transport debris), the Kennedy and Sheppard construction zones, and the Morningside back roads in winter. We keep winter-rated common sizes on the van from November through March.
             </p>
-            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-2">Pickering, 20 to 30 min</h3>
+            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-2">Pickering, 15 min</h3>
             <p className="mb-4 text-gray-700">
               Bay Ridges, Amberlea, Liverpool, Brock Ridge, West Shore, Rosebank, Dunbarton, commuter country. The 401 eastbound stretch between Whites Road and Brock Road is the construction-debris flat hotspot, so we run early-morning dispatch (5 to 8 AM) to get commuters moving before rush hour locks up. Stuck at the Pickering GO lot? We come to you there too.
             </p>
-            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-2">Ajax, 25 to 35 min</h3>
+            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-2">Ajax, 15 min</h3>
             <p className="mb-4 text-gray-700">
               Pickering Village, Central Ajax, Nottingham, Audley, Discovery Bay, Riverside, newer subdivisions where there's often no corner tire shop nearby. We fill that gap so you don't have to tow to Whitby or Pickering. Flats cluster on the 401 eastbound near Westney and Salem (transport debris) and on Harwood's freeze-thaw potholes.
             </p>
-            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-2">Whitby & Oshawa</h3>
+            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-2">Whitby & Oshawa, 15 min</h3>
             <p className="mb-4 text-gray-700">
-              We serve Whitby and Oshawa too, from the 401 corridor through the residential cores. Oshawa is the longest honest range in our zone, and we'll always give you a real ETA on the call rather than an optimistic guess, so you can plan around it.
+              We serve Whitby and Oshawa too, from the 401 corridor through the residential cores. Typical arrival is 15 minutes, and we'll always give you a live ETA on the call.
             </p>
             <CallNowButton source="service_content_tire-change_local" />
           </>
@@ -343,7 +343,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
       }
     ],
     faqs: [
-      { question: 'How fast can you get to me for a flat tire?', answer: 'It depends on distance and traffic: arrivals run from about 15 minutes in Scarborough (our home base) out to roughly 45 to 50 minutes for the far edge of Oshawa, with Pickering, Ajax, and Whitby in between. Real reviews cite arrivals of 10 to 20 minutes for closer calls, including a midnight flat. Either way, we give you a live ETA on the call so you know exactly when to expect us.' },
+      { question: 'How fast can you get to me for a flat tire?', answer: 'In Scarborough, Pickering, Ajax, Whitby and Oshawa, typical arrival is 15 minutes. Real reviews cite arrivals of 10 to 20 minutes, including a midnight flat. Either way, we give you a live ETA on the call so you know exactly when to expect us.' },
       { question: 'Do you come out at night or after hours?', answer: 'Yes, we run 24/7. Customers have called us at midnight and at 10:30 p.m. for flats and we came out and fixed them. A flat does not wait for business hours, and neither do we.' },
       { question: 'How much does it cost to fix a flat or patch a nail or screw puncture?', answer: 'We give you the exact price on the call before we dispatch, so there are no surprises when we arrive. A plug or patch of a tread puncture is the fastest fix, and a full replacement is quoted before we start any work. Customers consistently describe our pricing as fair; one driver was quoted "almost half" what other shops wanted. Call +1 844-814-0070 for a quick, no-obligation quote.' },
       { question: 'Can you find a slow leak or a screw that is not obviously leaking?', answer: 'Yes. We locate the puncture even when it is a slow leak you can barely see. One customer had a screw in the front tire that was hard to spot, and we found it and repaired the tire in under half an hour, late at night.' },
@@ -473,7 +473,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
       }
     ],
     faqs: [
-      { question: 'How fast can a jump start tech reach me in Pickering or Ajax?', answer: 'We average under 30 minutes across the Greater Toronto Area. By routing our local Pickering and Ajax units straight to your GPS pin, we consistently beat traditional tow truck ETAs.' },
+      { question: 'How fast can a jump start tech reach me in Pickering or Ajax?', answer: 'Typical arrival in Pickering and Ajax is 15 minutes. By routing our local Pickering and Ajax units straight to your GPS pin, we consistently beat traditional tow truck ETAs.' },
       { question: 'Is it safe to jump start my car with your professional equipment?', answer: 'Yes. Unlike consumer cables, we use computerized, surge-protecting jump boxes that monitor voltage output to prevent damage to your vehicle\'s electronics.' },
       { question: 'What if my car won\'t start after a boost in Whitby or Oshawa?', answer: 'If your battery is completely dead or you have a failed starter, our technician will provide a diagnostic and can assist in dispatching a flatbed tow truck to a local Whitby or Oshawa mechanic.' },
       { question: 'How long should I leave my car running after a jump start?', answer: 'We recommend driving for 30 to 45 minutes to allow the alternator sufficient time to recharge the battery.' },
@@ -590,19 +590,19 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
             <p className="mb-4">
               We're based in Scarborough at <strong>20 Antrim Crescent (M1P 4N3)</strong>, which gives us the tightest arrival times in the East End. Lockouts cluster in the same places everywhere: the lots where people park, lock up, and walk away.
             </p>
-            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Scarborough, 15 to 25 min (home base, fastest)</h3>
+            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Scarborough, 15 min (home base)</h3>
             <p className="mb-4 text-gray-700">
               From Agincourt and Malvern to Woburn, Cliffside, and Guildwood, we're minutes away. The recurring call spots are the big lots: Scarborough Town Centre, Agincourt Mall, gym and community-centre parking (where locker-room key mix-ups happen), and Kennedy Station. Quiet, discreet work, no tow-truck spectacle outside your building.
             </p>
-            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-2">Pickering, 20 to 30 min</h3>
+            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-2">Pickering, 15 min</h3>
             <p className="mb-4 text-gray-700">
               Bay Ridges, Amberlea, Liverpool, West Shore, Rosebank, Dunbarton, commuter country. The Pickering GO Station is a recurring morning lockout: keys locked during the rush, train pulling in. We also get calls from the Pickering Town Centre and the Frenchman's Bay trail lots. Tell dispatch your exact spot and we'll find you.
             </p>
-            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-2">Ajax, 25 to 35 min</h3>
+            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-2">Ajax, 15 min</h3>
             <p className="mb-4 text-gray-700">
               Pickering Village, Central Ajax, Nottingham, Audley, Discovery Bay, newer subdivisions where the nearest locksmith isn't around the corner. The Ajax GO Station, Ajax Pickering Hospital lot, and the Durham Centre are common call spots, and we know the layouts so we can reach you without blocking the lane.
             </p>
-            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-2">Whitby & Oshawa</h3>
+            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-2">Whitby & Oshawa, 15 min</h3>
             <p className="mb-4 text-gray-700">
               We cover Whitby (Downtown, Port Whitby, and Brooklin up north) and Oshawa, from Downtown and Samac through the Ontario Tech and Durham College campus lots. Oshawa is the longest honest range in our zone, and we'll always give you a real ETA on the call rather than an optimistic guess.
             </p>
@@ -636,7 +636,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
       }
     ],
     faqs: [
-      { question: 'I\'m locked out. How fast can you get to me?', answer: 'We give you a live ETA when you call, typically 15 to 35 minutes across the Greater Toronto Area, with Scarborough (our home base) on the fast end and Oshawa the longest honest range. Customers describe us arriving "fast" and "there in a flash." We give you a real ETA on the call rather than an optimistic guess.' },
+      { question: 'I\'m locked out. How fast can you get to me?', answer: 'We give you a live ETA when you call, typically 15 to 35 minutes across the Greater Toronto Area, and 15 minutes in Scarborough, Pickering, Ajax, Whitby and Oshawa. Customers describe us arriving "fast" and "there in a flash." We give you a real ETA on the call rather than an optimistic guess.' },
       { question: 'Will unlocking my car damage the door or window?', answer: 'No. We use damage-free air-wedge and long-reach tools designed for modern vehicles: no old slim-jims, no broken glass, no torn weatherstripping. If a car cannot be opened safely without damage, we will not force it; we will tell you straight and talk through the options.' },
       { question: 'What does a car lockout cost?', answer: 'We give you the price on the call before we dispatch, so there are no surprises: no hourly billing, no difficulty surcharge for a common vehicle, no after-hours premium, and no membership. Customers consistently call our pricing fair, with two lockout reviewers describing our rates as "fair" and "genuine." Call ' + PHONE_NUMBER + ' for a fast, no-obligation quote.' },
       { question: 'Do I need a membership?', answer: 'No. There is nothing to join and nothing to renew. You call when you need us and you pay only for the unlock, one time.' },
@@ -748,19 +748,19 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
             <p className="mb-4">
               We're based in Scarborough at <strong>20 Antrim Crescent (M1P 4N3)</strong>, right on the 401 corridor, which is where most out-of-gas calls happen. We work these highways every day and know where the stations thin out.
             </p>
-            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Scarborough, 15 to 25 min (home base, fastest)</h3>
+            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-2">Scarborough, 15 min (home base)</h3>
             <p className="mb-4 text-gray-700">
               From the 401 and Kingston Road through Agincourt, Malvern, and Guildwood, we're minutes away. The 401 eastbound stretches and the DVP merge are the usual out-of-gas spots, and we arrive with strobes and cones to secure the shoulder before delivering.
             </p>
-            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-2">Pickering, 20 to 30 min</h3>
+            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-2">Pickering, 15 min</h3>
             <p className="mb-4 text-gray-700">
               The classic Pickering call is a commuter running the 401 eastbound past the last convenient station before the Whites Road and Brock Road stretch, where the gauge hits empty right as the stations thin out. We cover the 401, the 407, and the Brock Road and Whites Road arterials, plus Bay Ridges, Amberlea, and Liverpool.
             </p>
-            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-2">Ajax, 25 to 35 min</h3>
+            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-2">Ajax, 15 min</h3>
             <p className="mb-4 text-gray-700">
               Out of gas on the 401 near Westney or Salem, or stranded on Harwood or Bayly? We come to you across Pickering Village, Central Ajax, and the waterfront, on the highway shoulder or in a lot, with the scene secured first.
             </p>
-            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-2">Whitby & Oshawa</h3>
+            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-2">Whitby & Oshawa, 15 min</h3>
             <p className="mb-4 text-gray-700">
               We cover the 401, 407, and 412 through Whitby, including the quieter 412, where there are fewer passing drivers if you run dry, and out to Oshawa along Simcoe and Ritson. Oshawa is the longest honest range in our zone, and we'll always give you a real ETA on the call rather than an optimistic guess.
             </p>
@@ -799,7 +799,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
       { question: 'Do you bring gas and diesel?', answer: 'Yes, regular, premium, or diesel. Tell dispatch what your vehicle takes when you call so we confirm and bring the right fuel. For diesel that ran completely dry, we help prime the fuel line after delivery so the engine restarts cleanly.' },
       { question: 'Can you come to me on the highway shoulder?', answer: 'Yes. We are set up for shoulder delivery on the major GTA corridors: the 401, 407, and 412, plus local arterials. We arrive with high-visibility strobes and cones and secure the scene before delivering. Stay in your vehicle with hazards on until we have the buffer up.' },
       { question: 'Is this cheaper than a tow?', answer: 'Almost always. A tow to a station plus your own ride out costs far more than a fuel drop, and you would still have to fill up once you got there. We bring the fuel to you and you drive yourself out.' },
-      { question: 'How fast can you get to me?', answer: 'We give you a live ETA on the call based on your exact location and current traffic, typically 15 to 35 minutes across the Greater Toronto Area, with Scarborough on the fast end and Oshawa the longest honest range.' },
+      { question: 'How fast can you get to me?', answer: 'We give you a live ETA on the call based on your exact location and current traffic, typically 15 to 35 minutes across the Greater Toronto Area, and 15 minutes in Scarborough, Pickering, Ajax, Whitby and Oshawa.' },
       { question: 'Do I need to be with the vehicle?', answer: 'Yes, stay safely with the vehicle, or in a safe spot nearby if you are on a shoulder, so we can confirm it is yours and deliver the fuel. Keep your hazards on and stay buckled in until we have the scene secured.' },
       { question: 'What if I run out again before reaching a station?', answer: 'We deliver enough to comfortably reach the nearest open station. If you know the closest one is unusually far, mention it to dispatch when you call and we will bring extra so you are covered.' },
     ]
@@ -1073,7 +1073,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
       }
     ],
     faqs: [
-      { question: 'How fast can you change my spare in Pickering or Ajax?', answer: 'Our average arrival across the Greater Toronto Area is under 30 minutes. We route the closest local unit straight to your GPS location.' },
+      { question: 'How fast can you change my spare in Pickering or Ajax?', answer: 'Typical arrival in Pickering and Ajax is 15 minutes. We route the closest local unit straight to your GPS location.' },
       { question: 'What if my lug nuts are seized or I lost my wheel lock key?', answer: 'No problem. We carry heavy-duty impact wrenches and extractor sockets to break free seized, rusted, or stripped lug nuts, and remove locking wheel nuts even without the key, without damaging your rims.' },
       { question: 'How far can I drive on a donut spare?', answer: 'Temporary donut spares are generally rated for short distances (about 80 km) and reduced speed (under 80 km/h). We\'ll advise you, and we can also bring a full tire to install if you have farther to go.' },
       { question: 'What if I don\'t have a spare tire at all?', answer: 'Many newer vehicles ship without one. If you have no spare, we can deliver and install a new or quality used tire in your size right on the spot. Just give us the size off your door jamb or tire sidewall.' },
@@ -1366,7 +1366,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     ],
     faqs: [
       { question: 'How do I know if it\'s my battery or my alternator?', answer: 'That\'s exactly what our diagnostic answers. We test the battery\'s state of health and the alternator\'s charging output separately, so you know whether you need a new battery, alternator work, or just a charge.' },
-      { question: 'How fast can you reach me in Pickering or Ajax for a battery test?', answer: 'Our average arrival across the Greater Toronto Area is under 30 minutes. We dispatch the nearest local unit straight to your location.' },
+      { question: 'How fast can you reach me in Pickering or Ajax for a battery test?', answer: 'Typical arrival in Pickering and Ajax is 15 minutes. We dispatch the nearest local unit straight to your location.' },
       { question: 'Can you test my battery in an underground condo garage?', answer: 'Yes. Our portable testing equipment lets us check your battery and charging system right in your parking stall in any Scarborough or GTA garage.' },
       { question: 'What is a parasitic drain?', answer: 'It\'s when something keeps drawing power after the car is off, a stuck relay, aftermarket accessory, or faulty module, slowly flattening the battery overnight. We measure the draw to help track it down.' },
       { question: 'If the test shows I need a new battery, can you install it right away?', answer: 'Yes. If your battery has failed, our technician can supply and install the correct replacement on the spot and recycle your old one. No second trip needed.' },
@@ -1454,7 +1454,7 @@ export const SERVICE_CONTENT: Record<string, ServiceContent> = {
     ],
     faqs: [
       { question: 'How do you know which battery my car needs?', answer: 'We match the correct group size, cold-cranking amps, and terminal configuration to your year, make, model, and engine. Just give us those details over the phone and we\'ll bring the right one.' },
-      { question: 'How fast can you replace my battery in the Greater Toronto Area?', answer: 'Our average arrival in Pickering, Ajax, Whitby, Oshawa, and Scarborough is under 30 minutes, and the install itself usually takes 15 to 20 minutes on-site.' },
+      { question: 'How fast can you replace my battery in the Greater Toronto Area?', answer: 'Our typical arrival in Pickering, Ajax, Whitby, Oshawa, and Scarborough is 15 minutes, and the install itself usually takes 15 to 20 minutes on-site.' },
       { question: 'Do you take away my old battery?', answer: 'Yes. We haul away and properly recycle your old lead-acid battery free of charge. No environmental fees or disposal hassle for you.' },
       { question: 'Will I lose my radio presets or settings when you swap the battery?', answer: 'On vehicles where it matters, our technician uses a memory-saver to preserve your settings during the swap. We\'ll let you know if your vehicle needs anything reset.' },
       { question: 'Do the batteries come with a warranty?', answer: 'Yes. The batteries we install carry a manufacturer warranty. Keep your receipt and we\'ll help if you ever need to claim it.' },

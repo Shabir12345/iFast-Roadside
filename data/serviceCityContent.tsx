@@ -179,13 +179,13 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
     },
     pickering: {
       seoTitle: 'Mobile Mechanic Pickering | 24/7 On-Site Car Repair | iFAST Roadside',
-      seoDescription: 'Expert mobile mechanic in Pickering. 24/7 emergency auto repair, diagnostics, and on-site service across Bay Ridges, Amberlea, and Liverpool. 20-30 min arrival. Call now.',
+      seoDescription: 'Expert mobile mechanic in Pickering. 24/7 emergency auto repair, diagnostics, and on-site service across Bay Ridges, Amberlea, and Liverpool. 15 min arrival. Call now.',
       keywords: 'mobile mechanic Pickering, on-site car repair Pickering, emergency mechanic Pickering, mobile auto repair Bay Ridges, car won\'t start Pickering',
       h1: 'Mobile Mechanic in Pickering: 24/7 Emergency Auto Repair',
       intro: (
         <>
           <p className="mb-4">
-            Mechanical failure in Pickering? <strong>{COMPANY_NAME}</strong> provides 24/7 mobile mechanic services across Bay Ridges, Amberlea, Liverpool, and the 401 corridor. Our technicians typically arrive in <strong>20-30 minutes</strong>, ready to diagnose and repair your vehicle on-site.
+            Mechanical failure in Pickering? <strong>{COMPANY_NAME}</strong> provides 24/7 mobile mechanic services across Bay Ridges, Amberlea, Liverpool, and the 401 corridor. Our technicians typically arrive in <strong>15 minutes</strong>, ready to diagnose and repair your vehicle on-site.
           </p>
           <p className="mb-4">
             Skip the tow truck and the long wait at the dealership. Our Pickering mobile mechanics handle everything from brake repairs to sensor replacements directly in your driveway or workplace parking lot.
@@ -212,7 +212,7 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
       faqs: [
         {
           question: 'What is your typical arrival time in Pickering?',
-          answer: 'We usually reach Pickering locations in 20-30 minutes. During rush hour, we utilize our knowledge of local backroads to maintain fast ETAs.'
+          answer: 'We usually reach Pickering locations in 15 minutes. During rush hour, we utilize our knowledge of local backroads to maintain fast ETAs.'
         },
         {
           question: 'Can you replace a starter on-site in Pickering?',
@@ -226,13 +226,13 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
     },
     ajax: {
       seoTitle: 'Mobile Mechanic Ajax | 24/7 Emergency Auto Repair | iFAST Roadside',
-      seoDescription: 'Need a mechanic in Ajax? iFAST offers 24/7 mobile mechanic services across Harwood, Salem, and Pickering Village. On-site diagnostics and repair. 25-35 min arrival.',
+      seoDescription: 'Need a mechanic in Ajax? iFAST offers 24/7 mobile mechanic services across Harwood, Salem, and Pickering Village. On-site diagnostics and repair. 15 min arrival.',
       keywords: 'mobile mechanic Ajax, on-site car repair Ajax, emergency mechanic Ajax, mobile auto repair Harwood, car diagnostics Ajax',
       h1: 'Mobile Mechanic in Ajax: On-Site Car Repair & Diagnostics',
       intro: (
         <>
           <p className="mb-4">
-            Don't let a mechanical breakdown stop you in Ajax. <strong>{COMPANY_NAME}</strong> dispatches certified mobile mechanics to Harwood, Salem, Pickering Village, and Audley with a <strong>25-35 minute</strong> ETA. We perform full engine diagnostics and on-site repairs 24/7.
+            Don't let a mechanical breakdown stop you in Ajax. <strong>{COMPANY_NAME}</strong> dispatches certified mobile mechanics to Harwood, Salem, Pickering Village, and Audley with a <strong>15 minute</strong> ETA. We perform full engine diagnostics and on-site repairs 24/7.
           </p>
           <p className="mb-4">
             Our Ajax mobile mechanics are equipped to handle electrical troubleshooting, brake service, and cooling system repairs right where you are. We save you time, money, and the stress of a tow.
@@ -467,13 +467,13 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
     },
     scarborough: {
       seoTitle: 'Mobile Tire Change Scarborough | 24/7 Flat Tire Repair | iFAST',
-      seoDescription: 'Flat tire in Scarborough? iFAST brings the tire shop to your driveway or the 401 shoulder: Agincourt, Malvern, Woburn. 15-25 min, 24/7. Call for a quote.',
+      seoDescription: 'Flat tire in Scarborough? iFAST brings the tire shop to your driveway or the 401 shoulder: Agincourt, Malvern, Woburn. 15 min, 24/7. Call for a quote.',
       keywords: 'mobile tire change Scarborough, flat tire repair Scarborough, emergency tire change Scarborough, mobile tire Agincourt, flat tire Malvern, 401 flat tire Scarborough, nail in tire Scarborough',
       h1: 'Mobile Tire Change in Scarborough: 24/7 Flat Tire Repair',
       intro: (
         <>
           <p className="mb-4">
-            A flat never picks a good moment: a nail you find before work in Agincourt, a slow leak gone soft overnight in Woburn, or pressure dropping on the 401 eastbound at rush hour. <strong>{COMPANY_NAME}</strong> brings the tire shop to wherever your car already is, so you skip the lineup and skip the tow. We're based right here at <strong>20 Antrim Crescent (M1P 4N3)</strong>, which gives Scarborough the tightest arrival times in the East End: typically <strong>15-25 minutes</strong>, 24/7.
+            A flat never picks a good moment: a nail you find before work in Agincourt, a slow leak gone soft overnight in Woburn, or pressure dropping on the 401 eastbound at rush hour. <strong>{COMPANY_NAME}</strong> brings the tire shop to wherever your car already is, so you skip the lineup and skip the tow. We're based right here at <strong>20 Antrim Crescent (M1P 4N3)</strong>, which gives Scarborough the tightest arrival times in the East End: typically <strong>15 minutes</strong>, 24/7.
           </p>
           <p className="mb-4">
             Our vans carry a plug-patch kit, common 15" to 20" sizes for sedans, SUVs, and light trucks, and a computerized balancer, so a tread puncture gets plugged on the spot, and a tire that can't be saved gets a real replacement, not a donut. Most flats are done in under 45 minutes from arrival. <strong>Call {PHONE_NUMBER} for a fast, no-obligation quote.</strong>
@@ -512,7 +512,7 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
         },
         {
           question: 'How fast can you reach me for a flat in Scarborough?',
-          answer: 'Typically 15-25 minutes anywhere in Scarborough, since we dispatch from 20 Antrim Crescent. Agincourt, Wexford, and Bendale see even faster arrivals. Real reviews cite 10-minute arrivals, including a midnight flat. We give you a live ETA on the call.'
+          answer: 'Typically 15 minutes anywhere in Scarborough, since we dispatch from 20 Antrim Crescent. Agincourt, Wexford, and Bendale see even faster arrivals. Real reviews cite 10-minute arrivals, including a midnight flat. We give you a live ETA on the call.'
         },
         {
           question: 'Can you come to my driveway on a Scarborough side street?',
@@ -526,13 +526,13 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
     },
     pickering: {
       seoTitle: 'Mobile Tire Service Pickering | Flat Tire Repair 24/7 | iFAST Roadside',
-      seoDescription: 'Mobile tire service in Pickering: flat tire repair, tire change and on-site replacement in Bay Ridges, Amberlea, Liverpool and on the 401. 20-30 min, 24/7.',
+      seoDescription: 'Mobile tire service in Pickering: flat tire repair, tire change and on-site replacement in Bay Ridges, Amberlea, Liverpool and on the 401. 15 min, 24/7.',
       keywords: 'mobile tire service Pickering, flat tire repair Pickering, tire change Pickering, mobile tire Bay Ridges, 401 flat tire Pickering, emergency tire Pickering, nail in tire Pickering',
       h1: 'Mobile Tire Service in Pickering: Flat Tire Repair & On-Site Swap',
       intro: (
         <>
           <p className="mb-4">
-            Flat tire in Pickering? <strong>{COMPANY_NAME}</strong> brings a fully equipped mobile tire van to wherever your car already is: a driveway in Bay Ridges, Amberlea, Liverpool, Dunbarton or Rougemount, the Pickering Town Centre lot, or the 401 shoulder. Pickering is the next city over from our base at <strong>20 Antrim Crescent in Scarborough</strong>, so typical arrival is <strong>20-30 minutes</strong>, 24/7, and we give you a real ETA on the call.
+            Flat tire in Pickering? <strong>{COMPANY_NAME}</strong> brings a fully equipped mobile tire van to wherever your car already is: a driveway in Bay Ridges, Amberlea, Liverpool, Dunbarton or Rougemount, the Pickering Town Centre lot, or the 401 shoulder. Pickering is the next city over from our base at <strong>20 Antrim Crescent in Scarborough</strong>, so typical arrival is <strong>15 minutes</strong>, 24/7, and we give you a real ETA on the call.
           </p>
           <p className="mb-4">
             The van carries a plug-patch kit, common 15" to 20" sizes for sedans, SUVs and light trucks, and a computerized balancer. A nail or screw in the tread gets plugged on the spot. A tire that can't be saved gets a proper replacement, balanced before you drive away, not a donut and a trip to a shop. <strong>Call {PHONE_NUMBER} for a fast, no-obligation quote.</strong>
@@ -577,7 +577,7 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
       faqs: [
         {
           question: 'How fast can you reach me for a flat in Pickering?',
-          answer: 'Typical arrival anywhere in Pickering is 20-30 minutes, since we dispatch from Scarborough right next door. Bay Ridges and west Pickering are usually on the faster end. We give you a live ETA when you call.'
+          answer: 'Typical arrival anywhere in Pickering is 15 minutes. We give you a live ETA when you call.'
         },
         {
           question: 'Can you fix a flat on the 401 in Pickering?',
@@ -599,13 +599,13 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
     },
     whitby: {
       seoTitle: 'Mobile Tire Service Whitby & Brooklin | Flat Tire Repair 24/7 | iFAST',
-      seoDescription: 'Mobile flat tire repair, tire change and on-site replacement across Whitby and Brooklin, including the 401, 407 and 412. 30-40 min arrival, 24/7. Call iFAST.',
+      seoDescription: 'Mobile flat tire repair, tire change and on-site replacement across Whitby and Brooklin, including the 401, 407 and 412. 15 min arrival, 24/7. Call iFAST.',
       keywords: 'mobile tire service Whitby, flat tire repair Whitby, tire change Whitby, mobile tire Brooklin, 412 flat tire, 401 flat tire Whitby, emergency tire Whitby, nail in tire Whitby',
       h1: 'Mobile Tire Service in Whitby: Flat Tire Repair Across the 401/407/412',
       intro: (
         <>
           <p className="mb-4">
-            Whitby is spread out, from Port Whitby on the lake to Brooklin in the north, and a flat can happen anywhere in between: a driveway in Williamsburg, the Thickson Road plazas, or the shoulder of the 401, 407 or 412. <strong>{COMPANY_NAME}</strong> sends a mobile tire van to all of it, with a typical arrival of <strong>30-40 minutes</strong>, 24/7. We give you a real ETA on the call, not a guess.
+            Whitby is spread out, from Port Whitby on the lake to Brooklin in the north, and a flat can happen anywhere in between: a driveway in Williamsburg, the Thickson Road plazas, or the shoulder of the 401, 407 or 412. <strong>{COMPANY_NAME}</strong> sends a mobile tire van to all of it, with a typical arrival of <strong>15 minutes</strong>, 24/7. We give you a real ETA on the call, not a guess.
           </p>
           <p className="mb-4">
             The van carries a plug-patch kit, common 15" to 20" sizes for sedans, SUVs and light trucks, and a computerized balancer. A tread puncture gets plugged on the spot; a tire that can't be saved gets a proper replacement, balanced before you leave. <strong>Call {PHONE_NUMBER} for a fast, no-obligation quote.</strong>
@@ -653,11 +653,11 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
       faqs: [
         {
           question: 'How fast can you reach me for a flat in Whitby?',
-          answer: 'Typical arrival is 30-40 minutes anywhere in Whitby. South Whitby near the 401 is usually on the faster end, and Brooklin can take a few minutes longer. We give you a live ETA when you call.'
+          answer: 'Typical arrival is 15 minutes anywhere in Whitby. We give you a live ETA when you call.'
         },
         {
           question: 'Do you service Brooklin for flat tires?',
-          answer: 'Yes. Brooklin calls typically get a 30-45 minute ETA. We do driveway service and roadside work along Baldwin Street and Winchester Road.'
+          answer: 'Yes. Brooklin calls typically get a 15 minute ETA. We do driveway service and roadside work along Baldwin Street and Winchester Road.'
         },
         {
           question: 'Can you fix a flat on the 412 or the 401 in Whitby?',
@@ -675,13 +675,13 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
     },
     oshawa: {
       seoTitle: 'Mobile Tire Service Oshawa | 24/7 Flat Tire Repair | iFAST Roadside',
-      seoDescription: 'Mobile tire service in Oshawa: flat tire repair, tire change and on-site replacement Downtown, in Samac, Vanier, near Ontario Tech and on the 401. Honest ETAs.',
+      seoDescription: 'Mobile tire service in Oshawa: flat tire repair, tire change and on-site replacement Downtown, in Samac, Vanier, near Ontario Tech and on the 401. 15 min ETA.',
       keywords: 'mobile tire service Oshawa, flat tire repair Oshawa, tire change Oshawa, Ontario Tech mobile tire, Durham College flat tire, 401 flat tire Oshawa, nail in tire Oshawa',
-      h1: 'Mobile Tire Service in Oshawa: Honest ETAs, 24/7 Dispatch',
+      h1: 'Mobile Tire Service in Oshawa: 15 Min ETA, 24/7 Dispatch',
       intro: (
         <>
           <p className="mb-4">
-            Oshawa sits at the east edge of our East GTA zone, so our honest typical ETA here is <strong>35-50 minutes</strong>, and we tell you that up front instead of promising something we can't deliver. <strong>{COMPANY_NAME}</strong> runs mobile tire calls across Downtown Oshawa, Samac, Vanier, Windfields, and the Ontario Tech and Durham College area, 24/7.
+            Our typical ETA anywhere in Oshawa is <strong>15 minutes</strong>, and we give you a live ETA on the call. <strong>{COMPANY_NAME}</strong> runs mobile tire calls across Downtown Oshawa, Samac, Vanier, Windfields, and the Ontario Tech and Durham College area, 24/7.
           </p>
           <p className="mb-4">
             The van carries a plug-patch kit, common 15" to 20" sizes for sedans, SUVs and light trucks, and a computerized balancer, and we confirm your size before we roll. A nail in the tread gets plugged on the spot; a tire that can't be saved gets a proper replacement, balanced before you leave. <strong>Call {PHONE_NUMBER} for a fast, no-obligation quote.</strong>
@@ -725,8 +725,8 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
       priceNote: 'Oshawa has a small distance adjustment compared with Scarborough-core rates because of the extra travel. We quote everything up front on the call, before we roll.',
       faqs: [
         {
-          question: 'Is 35-50 minutes really the ETA for Oshawa?',
-          answer: 'Yes, and that is an honest range. Our dispatch is in Scarborough, so real drive time to Oshawa is 35-50 minutes in normal traffic. We give you a live ETA when you call.'
+          question: 'Is 15 minutes really the ETA for Oshawa?',
+          answer: 'Yes. Typical arrival anywhere in Oshawa is 15 minutes. We give you a live ETA when you call.'
         },
         {
           question: 'Do you service the Ontario Tech and Durham College area?',
@@ -814,13 +814,13 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
     },
     scarborough: {
       seoTitle: 'Car Battery Jump Start Scarborough | 24/7 Boost | iFAST',
-      seoDescription: 'Dead battery in Scarborough? iFAST delivers 24/7 jump start and battery boost across Agincourt, Malvern, Woburn, and the 401. 15-25 min arrival. Call for a quote.',
+      seoDescription: 'Dead battery in Scarborough? iFAST delivers 24/7 jump start and battery boost across Agincourt, Malvern, Woburn, and the 401. 15 min arrival. Call for a quote.',
       keywords: 'jump start Scarborough, car battery boost Scarborough, dead battery Scarborough, battery jump Agincourt, jump start Malvern, 24 hour jump start Scarborough, car won\'t start Scarborough',
       h1: 'Car Battery Jump Start in Scarborough: 24/7 Boost Service',
       intro: (
         <>
           <p className="mb-4">
-            Turn the key in Agincourt and hear a click, slow crank, or nothing at all? <strong>{COMPANY_NAME}</strong> dispatches from our home base at <strong>20 Antrim Crescent (M1P 4N3)</strong>, so a technician with a commercial jump pack is typically <strong>15-25 minutes</strong> from anywhere in Scarborough: the fastest boost ETA in the East GTA. We start cars, trucks, SUVs, and vans, including deeply-discharged batteries that another car's cables won't touch.
+            Turn the key in Agincourt and hear a click, slow crank, or nothing at all? <strong>{COMPANY_NAME}</strong> dispatches from our home base at <strong>20 Antrim Crescent (M1P 4N3)</strong>, so a technician with a commercial jump pack is typically <strong>15 minutes</strong> from anywhere in Scarborough: the fastest boost ETA in the East GTA. We start cars, trucks, SUVs, and vans, including deeply-discharged batteries that another car's cables won't touch.
           </p>
           <p className="mb-4">
             We don't just boost and leave. We load-test the battery on the spot, about 60 seconds, so you know whether it will hold or whether it's failing. If it's done, we tell you straight and can often install a replacement the same visit, no tow. <strong>Call {PHONE_NUMBER} for a fast, no-obligation quote.</strong>
@@ -855,7 +855,7 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
       faqs: [
         {
           question: 'How fast can you reach me for a dead battery in Scarborough?',
-          answer: 'Typically 15-25 minutes anywhere in Scarborough, since we dispatch from 20 Antrim Crescent. Agincourt and the north end see the fastest arrivals. A real customer called us at 2am and we arrived in 15 minutes. We give you a live ETA on the call.'
+          answer: 'Typically 15 minutes anywhere in Scarborough, since we dispatch from 20 Antrim Crescent. Agincourt and the north end see the fastest arrivals. A real customer called us at 2am and we arrived in 15 minutes. We give you a live ETA on the call.'
         },
         {
           question: 'How cold is too cold for my battery?',
@@ -873,13 +873,13 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
     },
     pickering: {
       seoTitle: 'Car Battery Jump Start Pickering | 24/7 Boost | iFAST Roadside',
-      seoDescription: 'Dead battery in Pickering? iFAST brings 24/7 jump start and battery boost to Bay Ridges, Amberlea, Liverpool, and the Pickering GO lot. 20-30 min. Call for a quote.',
+      seoDescription: 'Dead battery in Pickering? iFAST brings 24/7 jump start and battery boost to Bay Ridges, Amberlea, Liverpool, and the Pickering GO lot. 15 min. Call for a quote.',
       keywords: 'jump start Pickering, car battery boost Pickering, dead battery Pickering, jump start Bay Ridges, 24 hour battery Pickering, Pickering GO battery, car won\'t start Pickering',
       h1: 'Car Battery Jump Start in Pickering: 24/7 Mobile Boost',
       intro: (
         <>
           <p className="mb-4">
-            Car won't start in Pickering? Clicks, a slow crank, or dash lights but no turnover usually means the battery. <strong>{COMPANY_NAME}</strong> brings a commercial jump pack to your driveway, parking lot, or the roadside anywhere in the city, including Bay Ridges, Amberlea, Liverpool, and West Shore, with a typical <strong>20-30 minute</strong> ETA, 24/7. It starts deeply-discharged batteries that another car's cables won't.
+            Car won't start in Pickering? Clicks, a slow crank, or dash lights but no turnover usually means the battery. <strong>{COMPANY_NAME}</strong> brings a commercial jump pack to your driveway, parking lot, or the roadside anywhere in the city, including Bay Ridges, Amberlea, Liverpool, and West Shore, with a typical <strong>15 minute</strong> ETA, 24/7. It starts deeply-discharged batteries that another car's cables won't.
           </p>
           <p className="mb-4">
             We boost, then load-test on the spot, about 60 seconds, so you know whether the battery will hold through the next cold night or whether it's failing. If it's done, we tell you straight and can often replace it the same visit, no tow. <strong>Call {PHONE_NUMBER} for a fast, no-obligation quote.</strong>
@@ -932,13 +932,13 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
     },
     ajax: {
       seoTitle: 'Battery Jump Start Ajax | 24/7 Boost Service | iFAST Roadside',
-      seoDescription: 'Dead battery in Ajax? 24/7 mobile jump start across Harwood, Salem, Pickering Village, Audley. 25-35 min arrival. Call iFAST Roadside.',
+      seoDescription: 'Dead battery in Ajax? 24/7 mobile jump start across Harwood, Salem, Pickering Village, Audley. 15 min arrival. Call iFAST Roadside.',
       keywords: 'jump start Ajax, car battery boost Ajax, dead battery Ajax, jump start Harwood, battery boost Salem, 24 hour battery Ajax',
       h1: 'Battery Jump Start in Ajax: 24/7 Mobile Boost Service',
       intro: (
         <>
           <p className="mb-4">
-            A dead battery in Ajax shouldn't derail your morning. <strong>{COMPANY_NAME}</strong> dispatches mobile jump start units to Ajax 24/7 with a typical <strong>25-35 minute</strong> ETA: Harwood, Salem, Westney, Audley, Pickering Village, and everywhere between. Commercial-grade jump packs start engines that retail cables give up on.
+            A dead battery in Ajax shouldn't derail your morning. <strong>{COMPANY_NAME}</strong> dispatches mobile jump start units to Ajax 24/7 with a typical <strong>15 minute</strong> ETA: Harwood, Salem, Westney, Audley, Pickering Village, and everywhere between. Commercial-grade jump packs start engines that retail cables give up on.
           </p>
           <p className="mb-4">
             Ajax drivers tend to get dead batteries in the new subdivisions where cars sit through cold weekends unused. We handle the boost in 10-15 minutes once we arrive, then load-test to confirm the battery can hold.
@@ -965,7 +965,7 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
       faqs: [
         {
           question: 'How fast can you reach Ajax with a jump pack?',
-          answer: 'Typical ETA is 25-35 minutes. North Ajax is faster than lakefront south Ajax. We\'ll give you a realistic window when you call based on current traffic and van location.'
+          answer: 'Typical ETA is 15 minutes. North Ajax is faster than lakefront south Ajax. We\'ll give you a realistic window when you call based on current traffic and van location.'
         },
         {
           question: 'Do you carry batteries for Ajax calls?',
@@ -979,13 +979,13 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
     },
     whitby: {
       seoTitle: 'Battery Jump Start Whitby & Brooklin | 24/7 Boost | iFAST Roadside',
-      seoDescription: 'Dead battery in Whitby or Brooklin? 24/7 jump start and battery boost across Port Whitby, Downtown, Brooklin, and the 412 corridor. 30-40 min arrival.',
+      seoDescription: 'Dead battery in Whitby or Brooklin? 24/7 jump start and battery boost across Port Whitby, Downtown, Brooklin, and the 412 corridor. 15 min arrival.',
       keywords: 'jump start Whitby, car battery boost Whitby, dead battery Whitby, jump start Brooklin, 24 hour battery Whitby, 412 dead battery',
       h1: 'Battery Jump Start in Whitby: Mobile Boost for Whitby & Brooklin',
       intro: (
         <>
           <p className="mb-4">
-            Car battery dead in Whitby or Brooklin? <strong>{COMPANY_NAME}</strong> runs mobile jump start service across the entire town, from Port Whitby on the lake to Brooklin up north, with a typical <strong>30-40 minute</strong> ETA. Commercial jump packs handle any battery a retail booster can't.
+            Car battery dead in Whitby or Brooklin? <strong>{COMPANY_NAME}</strong> runs mobile jump start service across the entire town, from Port Whitby on the lake to Brooklin up north, with a typical <strong>15 minute</strong> ETA. Commercial jump packs handle any battery a retail booster can't.
           </p>
           <p className="mb-4">
             Whitby's spread is what makes mobile service valuable here: Brooklin drivers especially benefit since they're far from downtown mechanic shops. We come to your driveway or parking spot, do the boost, load-test, and tell you honestly whether the battery will survive the next cold night.
@@ -1012,7 +1012,7 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
       faqs: [
         {
           question: 'Can you reach Brooklin for a dead battery call?',
-          answer: 'Yes. Brooklin is a regular service area. ETA is usually 30-45 minutes and we\'ll give you a realistic window when you call.'
+          answer: 'Yes. Brooklin is a regular service area. ETA is usually 15 minutes and we\'ll give you a realistic window when you call.'
         },
         {
           question: 'What if my car starts after the jump but dies again?',
@@ -1026,13 +1026,13 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
     },
     oshawa: {
       seoTitle: 'Battery Jump Start Oshawa | 24/7 Mobile Boost | iFAST Roadside',
-      seoDescription: '24/7 jump start service in Oshawa. Mobile battery boost across Downtown, Samac, Vanier, UOIT, and the 401 corridor. 35-50 min honest arrival. Call iFAST.',
+      seoDescription: '24/7 jump start service in Oshawa. Mobile battery boost across Downtown, Samac, Vanier, UOIT, and the 401 corridor. 15 min arrival. Call iFAST.',
       keywords: 'jump start Oshawa, car battery boost Oshawa, dead battery Oshawa, UOIT jump start, Durham College dead battery, 24 hour battery Oshawa',
-      h1: 'Battery Jump Start in Oshawa: 24/7 Honest-ETA Boost Service',
+      h1: 'Battery Jump Start in Oshawa: 24/7 Boost, 15 Min ETA',
       intro: (
         <>
           <p className="mb-4">
-            Dead battery in Oshawa? <strong>{COMPANY_NAME}</strong> dispatches 24/7 mobile jump start service from Scarborough with an honest <strong>35-50 minute</strong> typical ETA. We'd rather tell you the real number than promise 20 minutes and show up in 90 like some national fleets do.
+            Dead battery in Oshawa? <strong>{COMPANY_NAME}</strong> dispatches 24/7 mobile jump start service with a typical <strong>15 minute</strong> ETA, not the hour-plus waits some national fleets quote.
           </p>
           <p className="mb-4">
             Oshawa sees heavy jump start demand in winter: UOIT and Durham College students whose cars sit through weekends, commuters parking overnight at the GO, and older downtown neighborhoods where every third battery is past its prime. We handle all of it.
@@ -1046,7 +1046,7 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
             Common Oshawa calls: UOIT/Durham College student residences, downtown Oshawa driveways, industrial zones near GM, the Oshawa GO station commuter lot, and the Oshawa Centre parking. We also service the Samac and Vanier neighborhoods regularly.
           </p>
           <p className="mb-4">
-            Because Oshawa is at the edge of our zone, we dispatch only when a Scarborough van is free: that's the honest tradeoff. If you need ultra-fast help, tell us on the call and we'll tell you the best-case ETA.
+            We route the closest available unit and give you a live ETA on the call.
           </p>
         </>
       ),
@@ -1059,7 +1059,7 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
       faqs: [
         {
           question: 'Do you really service Oshawa from Scarborough?',
-          answer: 'Yes. Most Scarborough-based mobile roadside teams refuse Oshawa calls. We take them and give you an honest 35-50 minute ETA.'
+          answer: 'Yes. Oshawa is a regular service area with a typical 15 minute ETA.'
         },
         {
           question: 'Can you replace a dead battery in Oshawa same visit?',
@@ -1143,13 +1143,13 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
     },
     scarborough: {
       seoTitle: 'Car Lockout Service Scarborough | 24/7 Damage-Free Unlock | iFAST',
-      seoDescription: 'Locked out in Scarborough? iFAST opens your car damage-free, 24/7, no membership: Agincourt, Malvern, STC, Kennedy. 15-25 min arrival. Call for a quote.',
+      seoDescription: 'Locked out in Scarborough? iFAST opens your car damage-free, 24/7, no membership: Agincourt, Malvern, STC, Kennedy. 15 min arrival. Call for a quote.',
       keywords: 'car lockout Scarborough, locked keys in car Scarborough, car unlock Scarborough, 24 hour lockout Scarborough, car lockout Agincourt, damage-free unlock Scarborough',
       h1: 'Car Lockout Service in Scarborough: 24/7 Damage-Free Unlock',
       intro: (
         <>
           <p className="mb-4">
-            Keys sitting on the seat at Scarborough Town Centre, or locked in the car in your own Agincourt driveway? <strong>{COMPANY_NAME}</strong> comes to wherever you are and opens the car without a scratch. We dispatch from our home base at <strong>20 Antrim Crescent (M1P 4N3)</strong>, so Scarborough gets our fastest arrivals: typically <strong>15-25 minutes</strong>, any hour, day or night.
+            Keys sitting on the seat at Scarborough Town Centre, or locked in the car in your own Agincourt driveway? <strong>{COMPANY_NAME}</strong> comes to wherever you are and opens the car without a scratch. We dispatch from our home base at <strong>20 Antrim Crescent (M1P 4N3)</strong>, so Scarborough gets our fastest arrivals: typically <strong>15 minutes</strong>, any hour, day or night.
           </p>
           <p className="mb-4">
             Every unlock is done with damage-free tools: an air wedge plus a long-reach tool rated for modern door designs, never an old slim-jim that can tear the wiring inside the door. There's no membership to buy and nothing to sign up for; you pay only for the unlock. <strong>Call {PHONE_NUMBER} for a fast, no-obligation quote.</strong>
@@ -1184,7 +1184,7 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
       faqs: [
         {
           question: 'How fast can you reach me for a lockout in Scarborough?',
-          answer: 'Typically 15-25 minutes anywhere in Scarborough, since we dispatch from 20 Antrim Crescent: our home base. Customers describe us arriving "fast" and "there in a flash." We give you a live ETA when you call rather than an optimistic guess.'
+          answer: 'Typically 15 minutes anywhere in Scarborough, since we dispatch from 20 Antrim Crescent: our home base. Customers describe us arriving "fast" and "there in a flash." We give you a live ETA when you call rather than an optimistic guess.'
         },
         {
           question: 'Will unlocking my car damage the door or window?',
@@ -1202,13 +1202,13 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
     },
     pickering: {
       seoTitle: 'Car Lockout Service Pickering | 24/7 Damage-Free Unlock | iFAST',
-      seoDescription: 'Locked out in Pickering? iFAST opens your car damage-free, 24/7, no membership: Bay Ridges, Town Centre, Pickering GO. 20-30 min arrival. Call for a quote.',
+      seoDescription: 'Locked out in Pickering? iFAST opens your car damage-free, 24/7, no membership: Bay Ridges, Town Centre, Pickering GO. 15 min arrival. Call for a quote.',
       keywords: 'car lockout Pickering, locked keys in car Pickering, car unlock Pickering, 24 hour lockout Pickering, Pickering GO lockout, damage-free unlock Pickering',
       h1: 'Car Lockout Service in Pickering: 24/7 Mobile Unlock',
       intro: (
         <>
           <p className="mb-4">
-            Door swung shut with the keys still inside: at the Pickering GO lot, the Town Centre, or your own driveway in Amberlea? <strong>{COMPANY_NAME}</strong> comes to wherever you are and opens the car without a scratch, with a typical <strong>20-30 minute</strong> ETA across the city, 24/7. No membership, nothing to sign up for: you pay only for the unlock.
+            Door swung shut with the keys still inside: at the Pickering GO lot, the Town Centre, or your own driveway in Amberlea? <strong>{COMPANY_NAME}</strong> comes to wherever you are and opens the car without a scratch, with a typical <strong>15 minute</strong> ETA across the city, 24/7. No membership, nothing to sign up for: you pay only for the unlock.
           </p>
           <p className="mb-4">
             We open it damage-free with an air wedge and a long-reach tool rated for modern door designs: no old slim-jims, no broken glass, no torn weatherstripping. Most unlocks take only a few minutes once we arrive. <strong>Call {PHONE_NUMBER} for a fast, no-obligation quote.</strong>
@@ -1261,13 +1261,13 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
     },
     ajax: {
       seoTitle: 'Car Lockout Service Ajax | 24/7 Damage-Free Unlock | iFAST Roadside',
-      seoDescription: 'Locked out of your car in Ajax? 24/7 damage-free unlock across Harwood, Salem, Pickering Village, Ajax GO. 25-35 min arrival. Call iFAST.',
+      seoDescription: 'Locked out of your car in Ajax? 24/7 damage-free unlock across Harwood, Salem, Pickering Village, Ajax GO. 15 min arrival. Call iFAST.',
       keywords: 'car lockout Ajax, locked keys in car Ajax, car unlock Ajax, 24 hour lockout Ajax, Ajax GO lockout, lockout Harwood',
       h1: 'Car Lockout Service in Ajax: Mobile Unlock Across the City',
       intro: (
         <>
           <p className="mb-4">
-            Stuck outside your car in Ajax? <strong>{COMPANY_NAME}</strong> dispatches mobile lockout service across Harwood, Salem, Pickering Village, Audley, and Westney with a typical <strong>25-35 minute</strong> ETA. We use damage-free unlock tools: airbag wedges and long-reach rods rated for modern vehicle doors.
+            Stuck outside your car in Ajax? <strong>{COMPANY_NAME}</strong> dispatches mobile lockout service across Harwood, Salem, Pickering Village, Audley, and Westney with a typical <strong>15 minute</strong> ETA. We use damage-free unlock tools: airbag wedges and long-reach rods rated for modern vehicle doors.
           </p>
           <p className="mb-4">
             Most unlocks are complete in 5 minutes or less once we arrive. We'll verify you own the vehicle (ID + registration) before unlocking.
@@ -1308,13 +1308,13 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
     },
     whitby: {
       seoTitle: 'Car Lockout Service Whitby & Brooklin | 24/7 Unlock | iFAST Roadside',
-      seoDescription: 'Locked out of your car in Whitby or Brooklin? 24/7 damage-free unlock service. Port Whitby, Downtown, Thickson, Brooklin covered. 30-40 min arrival.',
+      seoDescription: 'Locked out of your car in Whitby or Brooklin? 24/7 damage-free unlock service. Port Whitby, Downtown, Thickson, Brooklin covered. 15 min arrival.',
       keywords: 'car lockout Whitby, locked keys in car Whitby, car unlock Whitby, lockout Brooklin, 24 hour lockout Whitby, Whitby GO lockout',
       h1: 'Car Lockout Service in Whitby: Mobile Unlock for Whitby & Brooklin',
       intro: (
         <>
           <p className="mb-4">
-            Locked out of your car in Whitby or Brooklin? <strong>{COMPANY_NAME}</strong> runs mobile lockout service across the entire town with a typical <strong>30-40 minute</strong> ETA. Damage-free unlock tools (airbag wedges, long-reach rods) handle almost every sedan, SUV, and light truck on the road.
+            Locked out of your car in Whitby or Brooklin? <strong>{COMPANY_NAME}</strong> runs mobile lockout service across the entire town with a typical <strong>15 minute</strong> ETA. Damage-free unlock tools (airbag wedges, long-reach rods) handle almost every sedan, SUV, and light truck on the road.
           </p>
           <p className="mb-4">
             Once we arrive, most unlocks are 5 minutes or less. We verify ownership before opening the door for your protection.
@@ -1328,7 +1328,7 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
             Typical Whitby lockout calls: Whitby GO and Thickson GO commuter lots, the Thickson Road big-box plazas, downtown Whitby gym and restaurant parking, Port Whitby waterfront parking, and Brooklin residential driveways. We see a clear weekend spike at the commercial strips.
           </p>
           <p className="mb-4">
-            Brooklin is a regular stop: we don't treat it as "out of zone" like some providers do. Expect 30-45 minute ETAs in Brooklin.
+            Brooklin is a regular stop: we don't treat it as "out of zone" like some providers do. Expect 15 minute ETAs in Brooklin.
           </p>
         </>
       ),
@@ -1341,7 +1341,7 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
       faqs: [
         {
           question: 'Do you service Brooklin for lockouts?',
-          answer: 'Yes, every day. Brooklin lockout calls get a 30-45 minute ETA and our standard flat rate: no distance penalty.'
+          answer: 'Yes, every day. Brooklin lockout calls get a 15 minute ETA and our standard flat rate: no distance penalty.'
         },
         {
           question: 'What about commercial vehicles in Whitby industrial parks?',
@@ -1355,13 +1355,13 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
     },
     oshawa: {
       seoTitle: 'Car Lockout Service Oshawa | 24/7 Mobile Unlock | iFAST Roadside',
-      seoDescription: '24/7 car lockout in Oshawa. Damage-free unlock across Downtown, Samac, Vanier, UOIT, Oshawa Centre. 35-50 min honest arrival. Call iFAST.',
+      seoDescription: '24/7 car lockout in Oshawa. Damage-free unlock across Downtown, Samac, Vanier, UOIT, Oshawa Centre. 15 min arrival. Call iFAST.',
       keywords: 'car lockout Oshawa, locked keys in car Oshawa, car unlock Oshawa, UOIT lockout, Durham College lockout, Oshawa Centre lockout',
-      h1: 'Car Lockout Service in Oshawa: Honest ETA Mobile Unlock',
+      h1: 'Car Lockout Service in Oshawa: 15 Min ETA Mobile Unlock',
       intro: (
         <>
           <p className="mb-4">
-            Locked out of your car in Oshawa? <strong>{COMPANY_NAME}</strong> dispatches mobile lockout service from Scarborough with an honest <strong>35-50 minute</strong> typical ETA. We'd rather tell you the real window than lowball it. Once we arrive, most Oshawa unlocks are complete in 5 minutes or less.
+            Locked out of your car in Oshawa? <strong>{COMPANY_NAME}</strong> dispatches mobile lockout service with a typical <strong>15 minute</strong> ETA. Once we arrive, most Oshawa unlocks are complete in 5 minutes or less.
           </p>
           <p className="mb-4">
             Damage-free tools, ID verification before unlocking, no hourly billing, just a flat rate and transparent timing.
@@ -1381,14 +1381,14 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
       ),
       uniqueAngle: (
         <p className="mb-4">
-          Students in Oshawa often face 2-3 hour waits with national roadside providers for a lockout. Our 35-50 min Oshawa ETA beats that, and our flat rate beats per-hour locksmith quotes.
+          Students in Oshawa often face 2-3 hour waits with national roadside providers for a lockout. Our 15 min Oshawa ETA beats that, and our flat rate beats per-hour locksmith quotes.
         </p>
       ),
       priceNote: 'Oshawa has a small distance adjustment on our standard lockout rate. Quoted before dispatch, with no surprises.',
       faqs: [
         {
           question: 'Do you really service Oshawa from Scarborough?',
-          answer: 'Yes. Most Scarborough-based roadside teams refuse Oshawa calls. We do them routinely with honest 35-50 min ETAs.'
+          answer: 'Yes. We do Oshawa lockouts routinely with a typical 15 min ETA.'
         },
         {
           question: 'Can you help at UOIT / Durham College?',
@@ -1468,13 +1468,13 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
     },
     scarborough: {
       seoTitle: 'Fuel Delivery Scarborough | 24/7 Emergency Gas Delivery | iFAST',
-      seoDescription: 'Ran out of gas in Scarborough? 24/7 emergency fuel delivery across Agincourt, Malvern, Woburn, and the 401. 15-25 min arrival. Call iFAST.',
+      seoDescription: 'Ran out of gas in Scarborough? 24/7 emergency fuel delivery across Agincourt, Malvern, Woburn, and the 401. 15 min arrival. Call iFAST.',
       keywords: 'fuel delivery Scarborough, emergency gas delivery Scarborough, out of gas Scarborough, 401 fuel delivery, gas delivery Agincourt, diesel delivery Scarborough',
       h1: 'Emergency Fuel Delivery in Scarborough: 24/7 Gas & Diesel',
       intro: (
         <>
           <p className="mb-4">
-            Ran out of gas in Scarborough? <strong>{COMPANY_NAME}</strong> delivers regular, premium, or diesel fuel to your location, whether a driveway, parking lot, or highway shoulder, with a typical <strong>15-25 minute</strong> ETA across the city. Standard delivery is up to 5 gallons (about 19 liters), enough to get you to the nearest station and keep going.
+            Ran out of gas in Scarborough? <strong>{COMPANY_NAME}</strong> delivers regular, premium, or diesel fuel to your location, whether a driveway, parking lot, or highway shoulder, with a typical <strong>15 minute</strong> ETA across the city. Standard delivery is up to 5 gallons (about 19 liters), enough to get you to the nearest station and keep going.
           </p>
           <p className="mb-4">
             We bring approved transport containers and hand the fuel over safely. No need to walk to a gas station with a red jug, and no risk of fueling from a container that wasn't built for it.
@@ -1521,7 +1521,7 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
       intro: (
         <>
           <p className="mb-4">
-            Coasting onto the shoulder in Pickering with a dead tank? <strong>{COMPANY_NAME}</strong> brings fuel directly to you: on the 401 shoulder, in a parking lot, or in your driveway, so you don't have to walk a busy road with a jerry can or pay for a tow you don't need. Tell us regular, premium, or diesel and we'll confirm it on the call. Our typical Pickering ETA is <strong>20-30 minutes</strong>, 24/7.
+            Coasting onto the shoulder in Pickering with a dead tank? <strong>{COMPANY_NAME}</strong> brings fuel directly to you: on the 401 shoulder, in a parking lot, or in your driveway, so you don't have to walk a busy road with a jerry can or pay for a tow you don't need. Tell us regular, premium, or diesel and we'll confirm it on the call. Our typical Pickering ETA is <strong>15 minutes</strong>, 24/7.
           </p>
           <p className="mb-4">
             We arrive with sealed, approved fuel containers and deliver enough to comfortably reach the nearest open station: the goal is to get you moving, not to fill the tank on the shoulder. On a highway shoulder, the technician sets high-viz strobes and cones first. It's almost always faster and cheaper than waiting on a flatbed. <strong>Call {PHONE_NUMBER} for a fast, no-obligation quote.</strong>
@@ -1574,13 +1574,13 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
     },
     ajax: {
       seoTitle: 'Fuel Delivery Ajax | 24/7 Emergency Gas | iFAST Roadside',
-      seoDescription: 'Out of gas in Ajax? 24/7 mobile fuel delivery across Harwood, Salem, Pickering Village, Ajax GO. 25-35 min arrival. Regular, premium, and diesel.',
+      seoDescription: 'Out of gas in Ajax? 24/7 mobile fuel delivery across Harwood, Salem, Pickering Village, Ajax GO. 15 min arrival. Regular, premium, and diesel.',
       keywords: 'fuel delivery Ajax, emergency gas delivery Ajax, out of gas Ajax, 401 fuel delivery Ajax, diesel delivery Ajax',
       h1: 'Emergency Fuel Delivery in Ajax: 24/7 Gas & Diesel',
       intro: (
         <>
           <p className="mb-4">
-            Out of gas in Ajax? <strong>{COMPANY_NAME}</strong> rolls mobile fuel delivery across Ajax 24/7, including Harwood, Salem, Pickering Village, Audley, and Westney, with a typical <strong>25-35 minute</strong> ETA. Regular, premium, or diesel, up to 5 gallons standard, more on request.
+            Out of gas in Ajax? <strong>{COMPANY_NAME}</strong> rolls mobile fuel delivery across Ajax 24/7, including Harwood, Salem, Pickering Village, Audley, and Westney, with a typical <strong>15 minute</strong> ETA. Regular, premium, or diesel, up to 5 gallons standard, more on request.
           </p>
           <p className="mb-4">
             Approved transport containers, safe fueling procedures, no red-jug improvisation. You get enough to reach the nearest station and carry on.
@@ -1621,13 +1621,13 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
     },
     whitby: {
       seoTitle: 'Fuel Delivery Whitby & Brooklin | 24/7 Emergency Gas | iFAST',
-      seoDescription: '24/7 fuel delivery in Whitby and Brooklin. Regular, premium, or diesel across Port Whitby, Downtown, Thickson, Brooklin, and 401/412. 30-40 min arrival.',
+      seoDescription: '24/7 fuel delivery in Whitby and Brooklin. Regular, premium, or diesel across Port Whitby, Downtown, Thickson, Brooklin, and 401/412. 15 min arrival.',
       keywords: 'fuel delivery Whitby, emergency gas delivery Whitby, out of gas Whitby, fuel delivery Brooklin, 412 fuel delivery, diesel delivery Whitby',
       h1: 'Emergency Fuel Delivery in Whitby: 24/7 Across Town & Brooklin',
       intro: (
         <>
           <p className="mb-4">
-            Stranded without fuel in Whitby or Brooklin? <strong>{COMPANY_NAME}</strong> delivers gas or diesel to your location 24/7 with a typical <strong>30-40 minute</strong> ETA. Standard drop is 5 gallons (~19L), enough to reach the nearest Whitby pump with plenty of margin.
+            Stranded without fuel in Whitby or Brooklin? <strong>{COMPANY_NAME}</strong> delivers gas or diesel to your location 24/7 with a typical <strong>15 minute</strong> ETA. Standard drop is 5 gallons (~19L), enough to reach the nearest Whitby pump with plenty of margin.
           </p>
           <p className="mb-4">
             We use approved transport containers, deploy safety cones at roadside calls, and quote the total cost before we roll.
@@ -1658,7 +1658,7 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
         },
         {
           question: 'Do you deliver to Brooklin?',
-          answer: 'Yes, as a standard service: no distance surcharge. Expect 30-45 minutes from call to arrival.'
+          answer: 'Yes, as a standard service: no distance surcharge. Expect 15 minutes from call to arrival.'
         },
         {
           question: 'Can I get diesel delivered?',
@@ -1668,13 +1668,13 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
     },
     oshawa: {
       seoTitle: 'Fuel Delivery Oshawa | 24/7 Emergency Gas | iFAST Roadside',
-      seoDescription: 'Out of gas in Oshawa? 24/7 mobile fuel delivery across Downtown, Samac, UOIT, Oshawa Centre, and 401. 35-50 min honest arrival. Call iFAST.',
+      seoDescription: 'Out of gas in Oshawa? 24/7 mobile fuel delivery across Downtown, Samac, UOIT, Oshawa Centre, and 401. 15 min arrival. Call iFAST.',
       keywords: 'fuel delivery Oshawa, emergency gas delivery Oshawa, out of gas Oshawa, 401 fuel delivery Oshawa, UOIT fuel delivery, diesel delivery Oshawa',
-      h1: 'Emergency Fuel Delivery in Oshawa: Honest ETAs, 24/7',
+      h1: 'Emergency Fuel Delivery in Oshawa: 15 Min ETA, 24/7',
       intro: (
         <>
           <p className="mb-4">
-            Ran dry in Oshawa? <strong>{COMPANY_NAME}</strong> dispatches mobile fuel delivery from Scarborough with an honest <strong>35-50 minute</strong> ETA. Regular, premium, or diesel, up to 5 gallons standard, at your driveway, parking lot, or highway shoulder.
+            Ran dry in Oshawa? <strong>{COMPANY_NAME}</strong> dispatches mobile fuel delivery with a typical <strong>15 minute</strong> ETA. Regular, premium, or diesel, up to 5 gallons standard, at your driveway, parking lot, or highway shoulder.
           </p>
           <p className="mb-4">
             Approved transport containers, safe fueling, and a quoted total before we roll. No "arrived, now I see the price" games.
@@ -1688,7 +1688,7 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
             Typical Oshawa fuel calls: 401 westbound near Thornton and Park Road, downtown Oshawa around King and Simcoe, UOIT / Durham College student parking, the Oshawa Centre area, and industrial zones near the GM complex. Winter commuter miscalculations are the #1 driver of Oshawa out-of-gas calls.
           </p>
           <p className="mb-4">
-            If you're heading east past Oshawa (toward Bowmanville), our 35-50 min ETA may be longer: we'll tell you that honestly before we dispatch.
+            If you're heading east past Oshawa (toward Bowmanville), the ETA may be longer than our 15 min Oshawa ETA: we'll tell you before we dispatch.
           </p>
         </>
       ),
@@ -1787,7 +1787,7 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
       intro: (
         <>
           <p className="mb-4">
-            Need your car towed in Scarborough? <strong>{COMPANY_NAME}</strong> dispatches flatbed tow trucks 24/7 with a typical <strong>20-30 minute</strong> ETA across the city. Flatbed (not hook-and-chain) means your vehicle is carried: safer for AWD, EVs, low-clearance cars, and collision damage.
+            Need your car towed in Scarborough? <strong>{COMPANY_NAME}</strong> dispatches flatbed tow trucks 24/7 with a typical <strong>15 minute</strong> ETA across the city. Flatbed (not hook-and-chain) means your vehicle is carried: safer for AWD, EVs, low-clearance cars, and collision damage.
           </p>
           <p className="mb-4">
             We tow accidents, breakdowns, impounds, repossessions, and relocations. Honest pricing quoted before the truck rolls, with no surprise fees when we arrive.
@@ -1834,7 +1834,7 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
       intro: (
         <>
           <p className="mb-4">
-            Need a tow in Pickering? <strong>{COMPANY_NAME}</strong> dispatches flatbed tow trucks 24/7 with a typical <strong>25-35 minute</strong> ETA. Flatbed means your vehicle rides on the deck: safer for AWD, EVs, low-clearance sports cars, and anything with collision damage.
+            Need a tow in Pickering? <strong>{COMPANY_NAME}</strong> dispatches flatbed tow trucks 24/7 with a typical <strong>15 minute</strong> ETA. Flatbed means your vehicle rides on the deck: safer for AWD, EVs, low-clearance sports cars, and anything with collision damage.
           </p>
           <p className="mb-4">
             Accident tows, breakdowns, impound moves, repossessions, and general relocations: we handle all of them with honest upfront pricing.
@@ -1881,7 +1881,7 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
       intro: (
         <>
           <p className="mb-4">
-            Need a tow in Ajax? <strong>{COMPANY_NAME}</strong> dispatches flatbed trucks 24/7 with a typical <strong>30-40 minute</strong> ETA across Harwood, Salem, Audley, Pickering Village, and Westney. Flatbed only: no hook-and-chain damage to your drivetrain.
+            Need a tow in Ajax? <strong>{COMPANY_NAME}</strong> dispatches flatbed trucks 24/7 with a typical <strong>15 minute</strong> ETA across Harwood, Salem, Audley, Pickering Village, and Westney. Flatbed only: no hook-and-chain damage to your drivetrain.
           </p>
           <p className="mb-4">
             Collisions, breakdowns, impounds, relocations: all with upfront pricing.
@@ -1928,7 +1928,7 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
       intro: (
         <>
           <p className="mb-4">
-            Need a flatbed tow in Whitby or Brooklin? <strong>{COMPANY_NAME}</strong> dispatches 24/7 across the entire town with a typical <strong>35-45 minute</strong> ETA. We cover the 401, 407, and 412 corridors: the 412 especially sees regular breakdown and collision work.
+            Need a flatbed tow in Whitby or Brooklin? <strong>{COMPANY_NAME}</strong> dispatches 24/7 across the entire town with a typical <strong>15 minute</strong> ETA. We cover the 401, 407, and 412 corridors: the 412 especially sees regular breakdown and collision work.
           </p>
           <p className="mb-4">
             Flatbed transport is the only safe method for AWD, EVs, sports cars, and collision-damaged vehicles. That's our default.
@@ -1969,13 +1969,13 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
     },
     oshawa: {
       seoTitle: 'Emergency Towing Oshawa | 24/7 Flatbed Tow Service | iFAST',
-      seoDescription: '24/7 flatbed towing in Oshawa. Accident tows, breakdowns, relocations across 401, 407, 412, UOIT, Downtown. 40-60 min honest arrival.',
+      seoDescription: '24/7 flatbed towing in Oshawa. Accident tows, breakdowns, relocations across 401, 407, 412, UOIT, Downtown. 15 min arrival.',
       keywords: 'towing Oshawa, emergency towing Oshawa, flatbed tow Oshawa, 401 towing Oshawa, 24 hour towing Oshawa, UOIT tow, accident tow Oshawa',
-      h1: 'Emergency Towing in Oshawa: Honest-ETA Flatbed Service',
+      h1: 'Emergency Towing in Oshawa: 15 Min ETA Flatbed Service',
       intro: (
         <>
           <p className="mb-4">
-            Need a tow in Oshawa? <strong>{COMPANY_NAME}</strong> dispatches flatbed trucks from Scarborough with an honest <strong>40-60 minute</strong> typical ETA: longer than our closer cities because it's a real drive, but we tell you upfront instead of lowballing.
+            Need a tow in Oshawa? <strong>{COMPANY_NAME}</strong> dispatches flatbed trucks with a typical <strong>15 minute</strong> ETA, and we give you a live ETA on the call.
           </p>
           <p className="mb-4">
             Accidents, breakdowns, impounds, relocations. Flatbed-only, honest pricing, no "surprise fees" when we arrive.
@@ -1995,14 +1995,14 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
       ),
       uniqueAngle: (
         <p className="mb-4">
-          Most Scarborough-based tow operators refuse Oshawa. We do it, with honest timing. Our trucks roll knowing the real drive time and we\'ll route through Taunton or Rossland if 401 traffic is brutal.
+          Oshawa is regular coverage for us, with a typical 15 minute ETA. We\'ll route through Taunton or Rossland if 401 traffic is brutal.
         </p>
       ),
       priceNote: 'Oshawa tow has a distance adjustment on top of the standard hookup fee. Quoted before dispatch, with no surprises.',
       faqs: [
         {
-          question: 'Is 40-60 minutes really your Oshawa ETA?',
-          answer: 'Yes, honestly. Scarborough-to-Oshawa on the 401 is a real 40-50 minute drive without traffic. We\'d rather be upfront than be late on a promised 20-minute ETA.'
+          question: 'Is 15 minutes really your Oshawa ETA?',
+          answer: 'Yes. Typical arrival anywhere in Oshawa is 15 minutes, and we give you a live ETA on the call.'
         },
         {
           question: 'Can you tow from UOIT or Durham College?',
@@ -2010,7 +2010,7 @@ export const SERVICE_CITY_CONTENT: Record<ServiceId, Record<CityId, ServiceCityC
         },
         {
           question: 'Do you tow east of Oshawa (Courtice, Bowmanville)?',
-          answer: 'Case-by-case. Call and we\'ll quote an honest ETA: often 60+ minutes from Scarborough, which may be longer than you want. We\'ll tell you straight.'
+          answer: 'Case-by-case. Call and we\'ll quote an honest ETA: often 60+ minutes, which may be longer than you want. We\'ll tell you straight.'
         }
       ]
     }

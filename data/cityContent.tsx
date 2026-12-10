@@ -70,7 +70,7 @@ export const CITY_CONTENT: Record<string, CityContent> = {
     seoDescription: 'Scarborough\'s local 24/7 roadside assistance. Mobile tire repair, battery boost, car lockout, fuel delivery, and towing across Agincourt, Malvern, Woburn, and the 401. 4.9★ rated. Call now.',
     keywords: 'roadside assistance Scarborough, mobile tire repair Scarborough, flat tire Scarborough, jump start Scarborough, car lockout Scarborough, towing Scarborough, 24 hour roadside Scarborough, battery boost Agincourt, flat tire Malvern',
     heroImage: '/roadside_technician_towing.jpg',
-    responseTime: '15-25 minutes',
+    responseTime: '15 minutes',
     tagline: 'Your Scarborough home base, fastest response in the East End',
     introParagraph: (
       <>
@@ -78,7 +78,7 @@ export const CITY_CONTENT: Record<string, CityContent> = {
           <strong>{COMPANY_NAME}</strong> is based right here in Scarborough at <strong>20 Antrim Crescent (M1P 4N3)</strong>, which means when you call us from anywhere in Scarborough, including Agincourt, Malvern, Woburn, Cliffside, Birchmount, or Rouge, a fully-equipped mobile unit is typically only minutes away. We've been the East End's go-to 24/7 roadside team for flat tires, dead batteries, lockouts, fuel drops, and emergency tows, with over <strong>{GOOGLE_REVIEWS_COUNT}+ verified Google reviews</strong> from Scarborough drivers.
         </p>
         <p className="mb-4">
-          Whether you're stuck on the 401 near Morningside, blew a tire on Kingston Road, or need a jump start in your driveway off Lawrence East, our Scarborough dispatchers route the closest unit to you in real time. Average arrival is <strong>15-25 minutes</strong>, faster than any fleet-based competitor dispatching from downtown or Brampton.
+          Whether you're stuck on the 401 near Morningside, blew a tire on Kingston Road, or need a jump start in your driveway off Lawrence East, our Scarborough dispatchers route the closest unit to you in real time. Average arrival is <strong>15 minutes</strong>, faster than any fleet-based competitor dispatching from downtown or Brampton.
         </p>
         <CallNowButton source="scarborough_intro" />
       </>
@@ -111,7 +111,7 @@ export const CITY_CONTENT: Record<string, CityContent> = {
     faqs: [
       {
         question: 'How fast can you reach me in Scarborough?',
-        answer: 'Typically 15-25 minutes anywhere in Scarborough. Our home base is at 20 Antrim Crescent (M1P 4N3), so neighbourhoods like Agincourt, Wexford, Bendale, and Birchmount see even faster response. Arrival times stretch slightly during 401 rush hour, but we always give you a live ETA when you call.'
+        answer: 'Typically 15 minutes anywhere in Scarborough. Our home base is at 20 Antrim Crescent (M1P 4N3), so neighbourhoods like Agincourt, Wexford, Bendale, and Birchmount see even faster response. Arrival times stretch slightly during 401 rush hour, but we always give you a live ETA when you call.'
       },
       {
         question: 'Do you service the 401 through Scarborough?',
@@ -140,12 +140,12 @@ export const CITY_CONTENT: Record<string, CityContent> = {
     seoDescription: 'Local 24/7 roadside assistance in Pickering. Mobile tire repair, battery boost, car lockout, fuel delivery, and towing across Bay Ridges, Amberlea, Liverpool, and the 401 corridor. 4.9★ rated. Call now.',
     keywords: 'roadside assistance Pickering, mobile tire repair Pickering, flat tire Pickering, jump start Pickering, car lockout Pickering, towing Pickering, 24 hour roadside Pickering, battery boost Bay Ridges, flat tire 401 Pickering',
     heroImage: '/tire_service_hero.jpg',
-    responseTime: '20-30 minutes',
+    responseTime: '15 minutes',
     tagline: 'Pickering\'s trusted East GTA roadside team, with fast response along the 401 corridor',
     introParagraph: (
       <>
         <p className="mb-4">
-          When you're stranded in <strong>Pickering</strong>, minutes matter. <strong>{COMPANY_NAME}</strong> dispatches from nearby Scarborough and positions mobile units along the 401 eastbound, so whether you're at the Pickering Town Centre, in a Bay Ridges driveway, or stuck near the GO Station, we typically reach you in <strong>20-30 minutes</strong>. We\'re the local go-to team for flat tires, jump starts, lockouts, fuel delivery, and emergency tows, with over <strong>{GOOGLE_REVIEWS_COUNT}+ verified Google reviews</strong>.
+          When you're stranded in <strong>Pickering</strong>, minutes matter. <strong>{COMPANY_NAME}</strong> dispatches from nearby Scarborough and positions mobile units along the 401 eastbound, so whether you're at the Pickering Town Centre, in a Bay Ridges driveway, or stuck near the GO Station, we typically reach you in <strong>15 minutes</strong>. We\'re the local go-to team for flat tires, jump starts, lockouts, fuel delivery, and emergency tows, with over <strong>{GOOGLE_REVIEWS_COUNT}+ verified Google reviews</strong>.
         </p>
         <p className="mb-4">
           Pickering is a commuter town, which means breakdowns often happen at the worst times: on the 401 during morning rush, in a GO parking lot late at night, or on a quiet residential street when the kids need school pickup. Our dispatchers understand the local geography: Whites Road, Liverpool, Brock, and the 401/407 interchange near Brock Road. We route the closest unit and give you a live ETA before you hang up.
@@ -181,7 +181,7 @@ export const CITY_CONTENT: Record<string, CityContent> = {
     faqs: [
       {
         question: 'How fast can you reach me in Pickering?',
-        answer: 'Our typical Pickering ETA is 20-30 minutes, a bit faster in Bay Ridges and Liverpool (closer to Scarborough), slightly longer north of Taunton Road. We route from our Scarborough hub and track the closest available unit in real time.'
+        answer: 'Our typical Pickering ETA is 15 minutes, and we route the closest available unit in real time, from Bay Ridges and Liverpool up past Taunton Road.'
       },
       {
         question: 'Do you service the 401 and 407 through Pickering?',
@@ -193,7 +193,7 @@ export const CITY_CONTENT: Record<string, CityContent> = {
       },
       {
         question: 'Do you cover North Pickering and Brougham?',
-        answer: 'Yes, though rural north-end calls add 5-10 minutes to our ETA. If you\'re past the 407 toward Claremont, we still come, just allow a bit more time.'
+        answer: 'Yes. North Pickering is covered with the same 15 minute ETA. If you\'re past the 407 toward Claremont, tell dispatch your cross-streets and we\'ll route the closest unit.'
       },
       {
         question: 'What does a flat tire change in Pickering typically cost?',
@@ -210,12 +210,12 @@ export const CITY_CONTENT: Record<string, CityContent> = {
     seoDescription: 'Fast 24/7 roadside assistance in Ajax. Mobile tire repair, jump starts, car lockouts, fuel delivery, and towing across Harwood, Pickering Village, Audley, and the 401. 4.9★ rated. Call now.',
     keywords: 'roadside assistance Ajax, mobile tire repair Ajax, flat tire Ajax, jump start Ajax, car lockout Ajax, towing Ajax, 24 hour roadside Ajax, battery boost Harwood, flat tire 401 Ajax',
     heroImage: '/roadside_assistance_help.jpg',
-    responseTime: '25-35 minutes',
+    responseTime: '15 minutes',
     tagline: 'Ajax roadside assistance from a team that actually knows Harwood, Salem, and Westney',
     introParagraph: (
       <>
         <p className="mb-4">
-          <strong>{COMPANY_NAME}</strong> serves Ajax around the clock, from Pickering Village in the north, through the Harwood and Salem corridors, down to the Lake Ontario waterfront. When you call, a fully-equipped mobile unit dispatches from our Scarborough base and typically reaches you in <strong>25-35 minutes</strong>. We handle flat tires, dead batteries, lockouts, fuel drops, and emergency towing, all with transparent pricing and no "out of zone" fees for Ajax calls.
+          <strong>{COMPANY_NAME}</strong> serves Ajax around the clock, from Pickering Village in the north, through the Harwood and Salem corridors, down to the Lake Ontario waterfront. When you call, the closest fully-equipped mobile unit is dispatched and typically reaches you in <strong>15 minutes</strong>. We handle flat tires, dead batteries, lockouts, fuel drops, and emergency towing, all with transparent pricing and no "out of zone" fees for Ajax calls.
         </p>
         <p className="mb-4">
           Ajax is growing fast, and so is the traffic on the 401 through town. A blown tire at Westney Road exit, a dead battery at the Audley Community Centre, or a lockout at the Ajax GO Station, we handle all of it with the same priority. Over <strong>{GOOGLE_REVIEWS_COUNT}+ verified Google reviews</strong> back us up.
@@ -251,7 +251,7 @@ export const CITY_CONTENT: Record<string, CityContent> = {
     faqs: [
       {
         question: 'How fast can you get to me in Ajax?',
-        answer: 'Typical Ajax ETA is 25-35 minutes. Pickering Village (west Ajax) tends to be faster since it\'s closer to Scarborough; Audley and north Ajax add a few minutes. We always give a live ETA when you call.'
+        answer: 'Typical Ajax ETA is 15 minutes. Pickering Village (west Ajax) tends to be faster since it\'s closer to Scarborough; Audley and north Ajax add a few minutes. We always give a live ETA when you call.'
       },
       {
         question: 'Do you cover the 401 exits in Ajax: Westney, Salem, Harwood?',
@@ -280,12 +280,12 @@ export const CITY_CONTENT: Record<string, CityContent> = {
     seoDescription: 'Local 24/7 roadside assistance in Whitby and Brooklin. Mobile tire repair, jump starts, car lockouts, fuel delivery, and towing across Port Whitby, Downtown, and the 401/412 corridor. 4.9★ rated.',
     keywords: 'roadside assistance Whitby, mobile tire repair Whitby, flat tire Whitby, jump start Whitby, car lockout Whitby, towing Whitby, roadside Brooklin, 24 hour roadside Whitby, 412 flat tire',
     heroImage: '/jump_start_hero.jpg',
-    responseTime: '30-40 minutes',
+    responseTime: '15 minutes',
     tagline: 'Whitby and Brooklin roadside help, covering the 401, 412, and everywhere between',
     introParagraph: (
       <>
         <p className="mb-4">
-          <strong>{COMPANY_NAME}</strong> serves all of Whitby, from <strong>Port Whitby on the lake to Brooklin up north</strong>, 24 hours a day. Whitby is one of the largest towns in Durham Region, with nearly 140,000 residents, and it stretches across a huge area with multiple highways: the 401, the 407, and the 412 connector. Our mobile units reach most Whitby locations in <strong>30-40 minutes</strong>. We handle flat tires, dead batteries, lockouts, fuel delivery, and emergency tows.
+          <strong>{COMPANY_NAME}</strong> serves all of Whitby, from <strong>Port Whitby on the lake to Brooklin up north</strong>, 24 hours a day. Whitby is one of the largest towns in Durham Region, with nearly 140,000 residents, and it stretches across a huge area with multiple highways: the 401, the 407, and the 412 connector. Our mobile units reach most Whitby locations in <strong>15 minutes</strong>. We handle flat tires, dead batteries, lockouts, fuel delivery, and emergency tows.
         </p>
         <p className="mb-4">
           Whether you\'re broken down at the Whitby GO Station, stranded on the 412 overpass, or stuck in a Brooklin driveway after a cold night, one call to our dispatchers puts a unit on the way. With <strong>{GOOGLE_REVIEWS_COUNT}+ verified reviews</strong>, we\'re a trusted local name, not a faceless call center operating from out of town.
@@ -299,7 +299,7 @@ export const CITY_CONTENT: Record<string, CityContent> = {
           Whitby has some specific roadside realities: the 412 is new (opened 2016) and relatively low-traffic, but that also means fewer good Samaritans and fewer emergency call boxes. If you break down on the 412 at night, having a fast, reliable mobile team on speed-dial matters. We know the entry and exit points: Taunton Road, Rossland Road, Baldwin Street, and we route from the closest interchange to your vehicle.
         </p>
         <p className="mb-4">
-          Brooklin is physically separate from downtown Whitby, farther north, past Taunton. Our response time there is toward the longer end (closer to 40 minutes from Scarborough), but we come. If you\'re in Brooklin, mention it to dispatch so we can route the most direct path via the 407 or Thickson Road North.
+          Brooklin is physically separate from downtown Whitby, farther north, past Taunton. Brooklin gets the same 15 minute ETA as the rest of Whitby. If you\'re in Brooklin, mention it to dispatch so we can route the most direct path via the 407 or Thickson Road North.
         </p>
       </>
     ),
@@ -321,7 +321,7 @@ export const CITY_CONTENT: Record<string, CityContent> = {
     faqs: [
       {
         question: 'How fast can you reach Whitby?',
-        answer: 'Typical Whitby ETA is 30-40 minutes. Downtown Whitby and Port Whitby are on the faster end (~30 min); Brooklin and the north end add 5-10 minutes. We always give a live ETA when you call.'
+        answer: 'Typical Whitby ETA is 15 minutes. That covers Downtown Whitby, Port Whitby, Brooklin and the north end. We always give a live ETA when you call.'
       },
       {
         question: 'Do you service the 412 highway in Whitby?',
@@ -329,7 +329,7 @@ export const CITY_CONTENT: Record<string, CityContent> = {
       },
       {
         question: 'Can you get to Brooklin? It\'s pretty far north.',
-        answer: 'Yes. Brooklin calls take a bit longer, typically 35-45 minutes, but we come, no surcharge for the distance. We route via the 407 or Thickson North depending on which is faster at the time of call.'
+        answer: 'Yes. Brooklin calls get the same 15 minute ETA, with no surcharge for the distance. We route via the 407 or Thickson North depending on which is faster at the time of call.'
       },
       {
         question: 'Do you handle commercial and fleet roadside in Whitby?',
@@ -350,12 +350,12 @@ export const CITY_CONTENT: Record<string, CityContent> = {
     seoDescription: '24/7 roadside assistance and mobile tire service in Oshawa. Flat tire repair, jump starts, car lockouts, fuel delivery, and emergency towing across Downtown, Samac, Vanier, and the 401/407/412. 4.9★ rated.',
     keywords: 'roadside assistance Oshawa, mobile tire repair Oshawa, flat tire Oshawa, jump start Oshawa, car lockout Oshawa, towing Oshawa, 24 hour roadside Oshawa, UOIT roadside, Durham College roadside, 401 Oshawa breakdown',
     heroImage: '/fuel_delivery_hero.jpg',
-    responseTime: '35-50 minutes',
+    responseTime: '15 minutes',
     tagline: 'Oshawa roadside coverage: we come to you, even at the east edge of our zone',
     introParagraph: (
       <>
         <p className="mb-4">
-          <strong>{COMPANY_NAME}</strong> is Oshawa\'s 24/7 roadside team for flat tires, dead batteries, lockouts, fuel delivery, and emergency towing. Oshawa sits at the eastern edge of our East GTA service zone, so our typical arrival is <strong>35-50 minutes</strong>, longer than closer cities, but we tell you honestly upfront. No other Scarborough-based mobile team routinely commits to Oshawa the way we do.
+          <strong>{COMPANY_NAME}</strong> is Oshawa\'s 24/7 roadside team for flat tires, dead batteries, lockouts, fuel delivery, and emergency towing. Our typical arrival anywhere in Oshawa is <strong>15 minutes</strong>, and we give you a live ETA on the call.
         </p>
         <p className="mb-4">
           We cover Oshawa end-to-end: Downtown, Samac, Vanier, Donevan, Westmount, the UOIT/Durham College campus area, and the 401/407/412 highways that converge here. With <strong>{GOOGLE_REVIEWS_COUNT}+ verified Google reviews</strong>, many from Oshawa residents, we\'re the trusted choice when closer options are unavailable or overcharging.
@@ -391,11 +391,11 @@ export const CITY_CONTENT: Record<string, CityContent> = {
     faqs: [
       {
         question: 'Do you really service Oshawa from Scarborough?',
-        answer: 'Yes. Our typical Oshawa ETA is 35-50 minutes depending on time of day and traffic. We tell you upfront: no surprise delays. If you need faster, call a downtown-Oshawa-based service; if you want a team with ' + GOOGLE_REVIEWS_COUNT + '+ reviews and transparent pricing, we\'re worth the wait.'
+        answer: 'Yes. Our typical Oshawa ETA is 15 minutes and we give you a live ETA on the call: no surprise delays, from a team with ' + GOOGLE_REVIEWS_COUNT + '+ reviews and transparent pricing.'
       },
       {
         question: 'What\'s the ETA to UOIT / Durham College area?',
-        answer: 'The north Oshawa campus corridor (Simcoe North, Conlin Road) is typically 40-50 minutes from our Scarborough base. If you\'re a student and need regular help, consider saving our number, since we\'re used to campus-area calls.'
+        answer: 'The north Oshawa campus corridor (Simcoe North, Conlin Road) is typically 15 minutes. If you\'re a student and need regular help, consider saving our number, since we\'re used to campus-area calls.'
       },
       {
         question: 'Do you cover the 401 east of Oshawa (toward Courtice and Bowmanville)?',
