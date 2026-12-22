@@ -30,12 +30,21 @@ function clean(value: unknown, max: number): string {
   return typeof value === 'string' ? value.trim().slice(0, max) : '';
 }
 
+// Single-line fields end up in the email subject and headers, so line breaks
+// and other control characters are removed to rule out header injection.
+function cleanLine(value: unknown, max: number): string {
+  return clean(value, max).replace(/[\u0000-\u001f\u007f]+/g, ' ').trim();
+}
+
+// The email becomes the Reply-To header, so only a plausible address is accepted.
+const EMAIL_RE = /^[^\s@<>",;]+@[^\s@<>",;]+\.[^\s@<>",;]+$/;
+
 function validate(body: Record<string, unknown>): { data?: LeadFields; error?: string } {
   const data: LeadFields = {
-    name: clean(body.name, MAX_LEN.name),
-    phone: clean(body.phone, MAX_LEN.phone),
-    email: clean(body.email, MAX_LEN.email),
-    service: clean(body.service, MAX_LEN.service),
+    name: cleanLine(body.name, MAX_LEN.name),
+    phone: cleanLine(body.phone, MAX_LEN.phone),
+    email: cleanLine(body.email, MAX_LEN.email),
+    service: cleanLine(body.service, MAX_LEN.service),
     message: clean(body.message, MAX_LEN.message),
   };
 
@@ -46,6 +55,9 @@ function validate(body: Record<string, unknown>): { data?: LeadFields; error?: s
     return { error: 'Please enter a phone number we can reach you on.' };
   }
   if (!data.message) return { error: 'Please add a message.' };
+  if (data.email && !EMAIL_RE.test(data.email)) {
+    return { error: 'Please check your email address, or leave it blank.' };
+  }
 
   return { data };
 }
