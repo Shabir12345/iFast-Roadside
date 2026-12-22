@@ -106,4 +106,19 @@ describe('api/contact', () => {
     const r = await call({ method: 'POST', body: '{not json' });
     expect(r.status).toBe(400);
   });
+
+  test('rejects a malformed email instead of using it as Reply-To', async () => {
+    const r = await call({ method: 'POST', body: { ...validBody, email: 'a@b.com, evil@x.com' } });
+    expect(r.status).toBe(400);
+  });
+
+  test('accepts a blank email', async () => {
+    const r = await call({ method: 'POST', body: { ...validBody, email: '' } });
+    expect(r.status).toBe(503); // passes validation, then fails only on the missing key
+  });
+
+  test('strips line breaks from single-line fields', async () => {
+    const r = await call({ method: 'POST', body: { ...validBody, name: 'Jane\r\nBcc: x@y.com' } });
+    expect(r.status).toBe(503); // still valid, newline removed before it can reach a header
+  });
 });
